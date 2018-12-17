@@ -1,0 +1,39 @@
+This documents the recommended procedure for creating a new release of ArviZ. Each of the following steps should be executed in order:
+
+1. Create branch for release, and check out this branch.
+
+1. Ensure that the example notebooks in `docs/source/notebooks` run without error. 
+
+1. Increment the version number. This is currently located in `arviz\__init__.py`.
+
+1. Install for local development (with new version number), and run tests:
+
+    ```bash
+    python setup.py develop
+    pytest arviz/tests
+    ```
+
+1. Test that it installs with `pip`:
+
+    * create test virtual environment (virtualenv)
+    * activate virtualenv
+    * install to virtualenv with `pip`
+    * deactivate and delete virtualenv
+
+1. Push branch to GitHub and confirm TravisCI test pass. 
+
+1. Merge into master.
+
+1. Draft a new release using github https://github.com/arviz-devs/arviz/releases
+
+
+1. Release on PyPI using Twine:
+
+    ```bash
+    python setup.py sdist bdist_wheel
+    twine upload dist/*
+    ```
+
+1. Announce the good news on twitter!
+
+
