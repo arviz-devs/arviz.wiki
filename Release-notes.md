@@ -21,11 +21,10 @@
 
 ### Deprecations
 
-*
+* `load_data` and `save_data` are deprecated for `from_netcdf` and `to_netcdf` respectively ([#490](https://github.com/arviz-devs/arviz/pull/490))
 
 ### Documentation
 
 * Add docs to plot compare ([#461](https://github.com/arviz-devs/arviz/pull/461))
 * Add InferenceData tutorial in header ([#502](https://github.com/arviz-devs/arviz/pull/502))
-
 * Added figure to InferenceData tutorial ([#510](https://github.com/arviz-devs/arviz/pull/510))
