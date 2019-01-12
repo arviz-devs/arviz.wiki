@@ -21,7 +21,7 @@
 
 ### Deprecations
 
-* `load_data` and `save_data` are deprecated for `from_netcdf` and `to_netcdf` respectively ([#490](https://github.com/arviz-devs/arviz/pull/490))
+* 
 
 ### Documentation
 
