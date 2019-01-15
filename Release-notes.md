@@ -9,8 +9,8 @@
 * KDE: Display quantiles ([#479](https://github.com/arviz-devs/arviz/pull/479))
 * Add multiple rope support to `plot_forest` ([#448](https://github.com/arviz-devs/arviz/pull/448))
 * Numba jit compilation to speed up some methods ([#515](https://github.com/arviz-devs/arviz/pull/515))
-* Add `from_dict` for easier creation of 'az.InferenceData` objects  ([#524](https://github.com/arviz-devs/arviz/pull/524))
-
+* Add `from_dict` for easier creation of az.InferenceData objects  ([#524](https://github.com/arviz-devs/arviz/pull/524))
+* Add stable logsumexp ([#522](https://github.com/arviz-devs/arviz/pull/522))
 
 
 ### Maintenance/fixes
