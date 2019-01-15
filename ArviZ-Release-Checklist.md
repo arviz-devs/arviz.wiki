@@ -17,7 +17,7 @@ This documents the recommended procedure for creating a new release of ArviZ. Ea
 
     * create test virtual environment (virtualenv)
     * activate virtualenv
-    * install to virtualenv with `pip`
+    * install to virtualenv with `pip arviz/`
     * deactivate and delete virtualenv
 
 1. Push branch to GitHub and confirm TravisCI test pass. 
