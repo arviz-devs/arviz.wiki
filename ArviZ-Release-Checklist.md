@@ -34,9 +34,14 @@ This documents the recommended procedure for creating a new release of ArviZ. Ea
     twine upload dist/*
     ```
     (note it might have to be `twine upload dist/arviz0.3.*` or similar if you have done this before)
+    (note you may need to install twine with pip)
+
 
 1. Install new version from PyPI and `python -c 'from arviz import *'`.
 
 1. Announce the good news on twitter!
+
+Other notes
+* Zenodo should generate a DOI. The integration is currently active through @canyon289's Zenodo account
 
 
