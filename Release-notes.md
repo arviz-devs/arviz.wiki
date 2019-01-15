@@ -7,6 +7,11 @@
 * Use Split R-hat ([#477](https://github.com/arviz-devs/arviz/pull/477))
 * Normalize from_xyz functions ([#490](https://github.com/arviz-devs/arviz/pull/490))
 * KDE: Display quantiles ([#479](https://github.com/arviz-devs/arviz/pull/479))
+* Add multiple rope support to `plot_forest` ([#448](https://github.com/arviz-devs/arviz/pull/448))
+* Numba jit compilation to speed up some methods ([#515](https://github.com/arviz-devs/arviz/pull/515))
+* Add `from_dict` for easier creation of 'az.InferenceData` objects  ([#524](https://github.com/arviz-devs/arviz/pull/524))
+
+
 
 ### Maintenance/fixes
 
@@ -16,7 +21,6 @@
 * Add Docker Testing to travisCI ([#473](https://github.com/arviz-devs/arviz/pull/473))
 * fix jointplot warning ([#478](https://github.com/arviz-devs/arviz/pull/478))
 * Fix tensorflow import bug ([#489](https://github.com/arviz-devs/arviz/pull/489)) 
-
 * Rename N_effective to S_effective ([#505](https://github.com/arviz-devs/arviz/pull/505))
 
 ### Deprecations
