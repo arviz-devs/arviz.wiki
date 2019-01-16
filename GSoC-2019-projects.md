@@ -8,7 +8,7 @@ ArviZ, is a Python package for exploratory analysis of Bayesian models. ArviZ ai
 * [Numba](https://github.com/arviz-devs/arviz/wiki/GSoC-2019-projects#numba)
 * [Artits](https://github.com/arviz-devs/arviz/wiki/GSoC-2019-projects#artists)
 * [Increase-support-for-circular-and-discrete-variables](https://github.com/arviz-devs/arviz/wiki/GSoC-2019-projects#increase-support-for-circular-and-discrete-variables)
-
+* (Julia & R integration with NetCDF format)[https://github.com/arviz-devs/arviz/wiki/GSoC-2019-projects#Julia & R integration with NetCDF format]
 
 
 ## Improve model comparison functionality
@@ -16,8 +16,9 @@ ArviZ, is a Python package for exploratory analysis of Bayesian models. ArviZ ai
 * Add new plots (make use of the pointwise-nature of WAIC/LOO)
 
 ### Possible mentors
-* Osvaldo Martin
 * Ari Hartikainen
+* Osvaldo Martin
+
 
 
 ## Numba
@@ -40,3 +41,9 @@ Including new plots (like circular KDEs) and the correct computations and displa
 ### Possible mentors
 * Osvaldo Martin
 
+### Julia & R integration with NetCDF format
+
+
+### Possible mentors
+* Ari Hartikainen
+* Colin Carrol
