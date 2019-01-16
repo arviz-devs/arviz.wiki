@@ -16,10 +16,8 @@ ArviZ, is a Python package for exploratory analysis of Bayesian models. ArviZ ai
 * Add new plots (make use of the pointwise-nature of WAIC/LOO)
 
 ### Possible mentors
-* Ari Hartikainen
 * Osvaldo Martin
-
-
+* Ari Hartikainen
 
 ## Numba
 * Speed up computations using numba, specially for stats and diagnostics. Implement xarrays ufuncs 
