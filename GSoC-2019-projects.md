@@ -11,7 +11,7 @@ New contributors should first read the [ArviZ documentation](https://arviz-devs.
 * [Improve-model-comparison-functionality](https://github.com/arviz-devs/arviz/wiki/GSoC-2019-projects#improve-model-comparison-functionality)
 * [Numba](https://github.com/arviz-devs/arviz/wiki/GSoC-2019-projects#numba)
 * [Artists](https://github.com/arviz-devs/arviz/wiki/GSoC-2019-projects#artists)
-* [Increase-support-for-circular-and-discrete-variables](https://github.com/arviz-devs/arviz/wiki/GSoC-2019-projects#increase-support-for-circular-and-discrete-variables)
+* [Increase support for circular and discrete variables](https://github.com/arviz-devs/arviz/wiki/GSoC-2019-projects#increase-support-for-circular-and-discrete-variables)
 * [Julia & R integration with NetCDF format](https://github.com/arviz-devs/arviz/wiki/GSoC-2019-projects#julia--r-integration-with-netcdf-format)
 
 
