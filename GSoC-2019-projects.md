@@ -10,9 +10,7 @@ New contributors should first read the [ArviZ documentation](https://arviz-devs.
 
 * [Improve-model-comparison-functionality](https://github.com/arviz-devs/arviz/wiki/GSoC-2019-projects#improve-model-comparison-functionality)
 * [Numba](https://github.com/arviz-devs/arviz/wiki/GSoC-2019-projects#numba)
-* [Artists](https://github.com/arviz-devs/arviz/wiki/GSoC-2019-projects#artists)
 * [Increase support for circular and discrete variables](https://github.com/arviz-devs/arviz/wiki/GSoC-2019-projects#increase-support-for-circular-and-discrete-variables)
-* [Julia & R integration with NetCDF format](https://github.com/arviz-devs/arviz/wiki/GSoC-2019-projects#julia--r-integration-with-netcdf-format)
 
 
 ## Improve model comparison functionality
@@ -26,14 +24,8 @@ It is often the case that we are confronted to more than one model that potentia
 [Numba](http://numba.pydata.org/numba-doc/latest/index.html) is an open source Just-In-Time (JIT) compiler that translates a subset of Python and NumPy code into fast machine code. The most common way to use Numba is through its collection of decorators that can be applied to your functions to instruct Numba to compile them. ArviZ use Numba. ArviZ has numba as an optional dependency, we aim to identify computational bottlenecks and speed up code using numba, specially for stats and diagnostics, and also implement xarrays ufuncs. 
 
 ### Possible mentors
-* Colin Carrol
 * Osvaldo Martin
-
-## Artists
-* Use matplotlib artists to simplify the API and provide
-
-### Possible mentors
-* Colin Carrol
+* Ravin Kumar
 
 
 ## Increase support for circular and discrete variables
@@ -41,10 +33,5 @@ Currently ArviZ's plots distinguish between discrete and continuous variables. H
 
 ### Possible mentors
 * Osvaldo Martin
-
-### Julia & R integration with NetCDF format
-
-
-### Possible mentors
+* Ravin Kumar
 * Ari Hartikainen
-* Colin Carrol
