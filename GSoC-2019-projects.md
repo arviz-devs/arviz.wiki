@@ -10,7 +10,7 @@ New contributors should first read the [ArviZ documentation](https://arviz-devs.
 
 * [Improve-model-comparison-functionality](https://github.com/arviz-devs/arviz/wiki/GSoC-2019-projects#improve-model-comparison-functionality)
 * [Numba](https://github.com/arviz-devs/arviz/wiki/GSoC-2019-projects#numba)
-* [Artits](https://github.com/arviz-devs/arviz/wiki/GSoC-2019-projects#artists)
+* [Artists](https://github.com/arviz-devs/arviz/wiki/GSoC-2019-projects#artists)
 * [Increase-support-for-circular-and-discrete-variables](https://github.com/arviz-devs/arviz/wiki/GSoC-2019-projects#increase-support-for-circular-and-discrete-variables)
 * [Julia & R integration with NetCDF format](https://github.com/arviz-devs/arviz/wiki/GSoC-2019-projects#julia--r-integration-with-netcdf-format)
 
@@ -37,7 +37,7 @@ It is often the case that we are confronted to more than one model that potentia
 
 
 ## Increase support for circular and discrete variables
-Including new plots (like circular KDEs) and the correct computations and display of stats and diagnostics
+Currently ArviZ's plots distinguish between discrete and continuous variables. Histograms are used for discrete distributions (variables of integer type) and kernel density estimations (KDE) for continuous distributions (variables of float type). Some functions for circular variables are supported, but this type of variable is not automatically inferred, instead the users must specify they are working with circular variables. Overall the support for continuous variables is very good, not very good for discrete variables and very poor for circular variables. For example there are no proper plots for circular variables like circular KDEs or histograms. Diagnostic and stats are properly computed for circular variables but functions like `az.summary()` does not properly display them. This project aim to make all this 3 categories of variable ArviZ's first-class citizens.  
 
 ### Possible mentors
 * Osvaldo Martin
