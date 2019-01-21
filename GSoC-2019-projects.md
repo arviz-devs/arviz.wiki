@@ -8,8 +8,8 @@ New contributors should first read the [ArviZ documentation](https://arviz-devs.
 
 # Projects
 
-* [Improve-model-comparison-functionality](https://github.com/arviz-devs/arviz/wiki/GSoC-2019-projects#improve-model-comparison-functionality)
-* [Numba](https://github.com/arviz-devs/arviz/wiki/GSoC-2019-projects#numba)
+* [Improve model comparison functionality](https://github.com/arviz-devs/arviz/wiki/GSoC-2019-projects#improve-model-comparison-functionality)
+* [Apply Numba project-wise](https://github.com/arviz-devs/arviz/wiki/GSoC-2019-projects#numba)
 * [Increase support for circular and discrete variables](https://github.com/arviz-devs/arviz/wiki/GSoC-2019-projects#increase-support-for-circular-and-discrete-variables)
 
 
@@ -20,7 +20,7 @@ It is often the case that we are confronted to more than one model that potentia
 * Osvaldo Martin
 * Ari Hartikainen
 
-## Numba
+## Apply Numba project-wise
 [Numba](http://numba.pydata.org/numba-doc/latest/index.html) is an open source Just-In-Time (JIT) compiler that translates a subset of Python and NumPy code into fast machine code. The most common way to use Numba is through its collection of decorators that can be applied to your functions to instruct Numba to compile them. ArviZ use Numba. ArviZ has numba as an optional dependency, we aim to identify computational bottlenecks and speed up code using numba, specially for stats and diagnostics, and also implement xarrays ufuncs. 
 
 ### Possible mentors
