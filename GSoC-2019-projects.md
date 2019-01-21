@@ -1,6 +1,6 @@
 # ArviZ
 
-ArviZ, is a Python package for exploratory analysis of Bayesian models. ArviZ aims to integrates seamlessly with established probabilistic programming languages like PyStan, PyMC, Edward, emcee, Pyro and easily integrated with novel or bespoke Bayesian analyses. Where the aim of the probabilistic programming languages is to make it easy to build and solve Bayesian models, the aim of the ArviZ library is to make it easy to process and analyze the results from the Bayesian models.
+ArviZ, is a Python package for exploratory analysis of Bayesian models. ArviZ aims to integrate seamlessly with established probabilistic programming languages like PyStan, PyMC (3 and 4), Edward, emcee, Pyro, and to be easily integrated with novel or bespoke Bayesian analyses. Where the aim of the probabilistic programming languages is to make it easy to build and solve Bayesian models, the aim of the ArviZ library is to make it easy to process and analyze the results from those Bayesian models.
 
 ## Getting started
 
@@ -14,18 +14,19 @@ New contributors should first read the [ArviZ documentation](https://arviz-devs.
 
 
 ## Improve model comparison functionality
-It is often the case that we are confronted to more than one model that potentially explain the same data. One way to choose a single model is to use an Information Criteria (IC). While probably the most widespread IC is Akaike Information Criteria, this IC is not general enough to be useful for Bayesian models. Fortunately, there is an alternative; the Widely Applicable Information Criterion (WAIC). This is a fully Bayesian criterion for estimating out-of-sample expectation, using the computed log pointwise posterior predictive density and correcting for the effective number of parameters to adjust for over-fitting. WAIC is applicable even if the posterior distribution is far from any normal distribution. It can be applied essentially to any Bayesian Model, including hierarchical models, mixture models, neural networks, etc. Yet another useful alternative is to compute approximate leave-one-out cross-validation (LOO-CV). ArviZ has support for both WAIC and LOO, but is still lacking of plots and diagnostics to ease the use and interpretation of this too metrics. This project is about implementing those. 
+It is often the case that we have more than one model that potentially explains the same data. One way to choose a single model is to use an Information Criteria (IC). While probably the most widespread IC is the Akaike Information Criteria, this IC is not general enough to be useful for Bayesian models. Fortunately, there is an alternative: the Widely Applicable Information Criterion (WAIC). This is a fully Bayesian criterion for estimating out-of-sample expectation, using the computed log pointwise posterior predictive density and correcting for the effective number of parameters to adjust for over-fitting. WAIC is applicable even if the posterior distribution is far from any normal distribution. It can be applied to essentially any Bayesian model, including hierarchical models, mixture models, neural networks, etc. Yet another useful alternative is to compute approximate leave-one-out cross-validation (LOO-CV). ArviZ has support for both WAIC and LOO, but is still lacking of plots and diagnostics to ease the use and interpretation of these two metrics. This project is about implementing those. 
 
 ### Possible mentors
 * Osvaldo Martin
 * Ari Hartikainen
 
-## Apply Numba project-wise
-[Numba](http://numba.pydata.org/numba-doc/latest/index.html) is an open source Just-In-Time (JIT) compiler that translates a subset of Python and NumPy code into fast machine code. The most common way to use Numba is through its collection of decorators that can be applied to your functions to instruct Numba to compile them. ArviZ use Numba. ArviZ has numba as an optional dependency, we aim to identify computational bottlenecks and speed up code using numba, specially for stats and diagnostics, and also implement xarrays ufuncs. 
+## Apply Numba project-wide
+[Numba](http://numba.pydata.org/numba-doc/latest/index.html) is an open source Just-In-Time (JIT) compiler that translates a subset of Python and NumPy code into fast machine code. The most common way to use Numba is through its collection of decorators that can be applied to your functions to instruct Numba to compile them. ArviZ uses Numba as an optional dependency, so that downstream projects may opt to use numba. We aim to identify computational bottlenecks and speed up code using numba, specifically for stats and diagnostics, and also implement xarrays ufuncs to broadcast across xarrays. 
 
 ### Possible mentors
 * Osvaldo Martin
 * Ravin Kumar
+* Colin Carroll
 
 
 ## Increase support for circular and discrete variables
