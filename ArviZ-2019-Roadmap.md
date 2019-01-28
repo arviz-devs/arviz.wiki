@@ -1,4 +1,8 @@
 # Features
+What stuff do we want in ArviZ?
+* Artists
+* Linear Counter Factual plots?
+* VI support?
 
 # Testing
 ## Split testing two primary chunks
