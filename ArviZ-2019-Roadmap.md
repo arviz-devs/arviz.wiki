@@ -20,8 +20,9 @@ General architecture is as proposed below
 ![arviz_stuff](https://user-images.githubusercontent.com/7213793/51845500-7dc13e80-22cc-11e9-9649-011d20e25d62.png)
 
 ## Testing without needing all Inference Libraries
-Currently testing requires all inference libraries to be present. For ease of use, and to encourage development, it would be beneficial to allow portions of test code to be run when only one Inference library is present
-See this issue: https://github.com/arviz-devs/arviz/issues/553
+Currently testing requires all inference libraries to be present. For ease of use, and to encourage development, it would be beneficial to allow portions of test code to be run when only one Inference library is present  
+
+https://github.com/arviz-devs/arviz/issues/553
 
 ## Docker Cache
 ArviZ CI rebuilds entire docker container for every test branch. Caching certain portions would reduce CI time, helping increase development speed and reduce infrastructure load.
