@@ -4,6 +4,10 @@ What stuff do we want in ArviZ?
 * Linear Counter Factual plots?
 * VI support?
 
+## GSOC Projects
+Google Summer of Code proposals include details on desired functionality as well
+https://github.com/arviz-devs/arviz/wiki/GSoC-2019-projects
+
 # Testing
 ## Split testing two primary chunks
 Currently ArviZ test suite tests plotting and conversion numerous times, and requires all inference libraries to be present to test plotting and statistics code easily. Benefits of InferenceData abstraction would include
