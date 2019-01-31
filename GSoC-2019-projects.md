@@ -4,12 +4,14 @@ ArviZ, is a Python package for exploratory analysis of Bayesian models. ArviZ ai
 
 ## Getting started
 
-New contributors should first read the [ArviZ documentation](https://arviz-devs.github.io/arviz/) and be familiar with [matplotlib](https://matplotlib.org/). Before tackling a bigger project it is a good idea to start with some beginner issues which can be found [here](https://github.com/arviz-devs/arviz/labels/Beginner) and [here](https://github.com/arviz-devs/arviz/labels/Good%20first%20issue). 
+New contributors should first read the [ArviZ documentation](https://arviz-devs.github.io/arviz/) and be familiar with [matplotlib](https://matplotlib.org/) and familiar with the basics of git and [github](https://guides.github.com/activities/hello-world/).
+
+Before tackling a bigger project it is a good idea to start with some beginner issues which can be found [here](https://github.com/arviz-devs/arviz/labels/Beginner) and [here](https://github.com/arviz-devs/arviz/labels/Good%20first%20issue). 
 
 # Projects
 
 * [Improve model comparison functionality](https://github.com/arviz-devs/arviz/wiki/GSoC-2019-projects#improve-model-comparison-functionality)
-* [Apply Numba project-wise](https://github.com/arviz-devs/arviz/wiki/GSoC-2019-projects#numba)
+* [Apply Numba project-wide](https://github.com/arviz-devs/arviz/wiki/GSoC-2019-projects#Apply-Numba-project-wide)
 * [Increase support for circular and discrete variables](https://github.com/arviz-devs/arviz/wiki/GSoC-2019-projects#increase-support-for-circular-and-discrete-variables)
 
 
