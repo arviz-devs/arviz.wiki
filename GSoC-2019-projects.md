@@ -14,6 +14,12 @@ Before tackling a bigger project it is a good idea to start with some beginner i
 * [Apply Numba project-wide](https://github.com/arviz-devs/arviz/wiki/GSoC-2019-projects#Apply-Numba-project-wide)
 * [Increase support for circular and discrete variables](https://github.com/arviz-devs/arviz/wiki/GSoC-2019-projects#increase-support-for-circular-and-discrete-variables)
 
+## Expected benefits of working on ArviZ
+Students can who work on ArviZ can expect to their skillset to grow in
+* Bayesian Inference libraries
+* Bayesian modeling workflow and model criticism
+* Matplotlib usage
+* Numba optimization (depending on library)
 
 ## Improve model comparison functionality
 It is often the case that we have more than one model that potentially explains the same data. One way to choose a single model is to use an Information Criteria (IC). While probably the most widespread IC is the Akaike Information Criteria, this IC is not general enough to be useful for Bayesian models. Fortunately, there is an alternative: the Widely Applicable Information Criterion (WAIC). This is a fully Bayesian criterion for estimating out-of-sample expectation, using the computed log pointwise posterior predictive density and correcting for the effective number of parameters to adjust for over-fitting. WAIC is applicable even if the posterior distribution is far from any normal distribution. It can be applied to essentially any Bayesian model, including hierarchical models, mixture models, neural networks, etc. Yet another useful alternative is to compute approximate leave-one-out cross-validation (LOO-CV). ArviZ has support for both WAIC and LOO, but is still lacking of plots and diagnostics to ease the use and interpretation of these two metrics. This project is about implementing those. 
@@ -29,7 +35,6 @@ It is often the case that we have more than one model that potentially explains 
 * Osvaldo Martin
 * Ravin Kumar
 * Colin Carroll
-
 
 ## Increase support for circular and discrete variables
 Currently ArviZ's plots distinguish between discrete and continuous variables. Histograms are used for discrete distributions (variables of integer type) and kernel density estimations (KDE) for continuous distributions (variables of float type). Some functions for circular variables are supported, but this type of variable is not automatically inferred, instead the users must specify they are working with circular variables. Overall the support for continuous variables is very good, not very good for discrete variables and very poor for circular variables. For example there are no proper plots for circular variables like circular KDEs or histograms. Diagnostic and stats are properly computed for circular variables but functions like `az.summary()` does not properly display them. This project aims to make all 3 categories of variables first-class citizens in ArviZ.  
