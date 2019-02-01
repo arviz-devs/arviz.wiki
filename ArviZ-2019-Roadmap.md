@@ -9,7 +9,7 @@ Google Summer of Code proposals include details on desired functionality as well
 https://github.com/arviz-devs/arviz/wiki/GSoC-2019-projects
 
 # Testing
-## Split testing two primary chunks
+## Split testing into two primary chunks
 Currently ArviZ test suite tests plotting and conversion numerous times, and requires all inference libraries to be present to test plotting and statistics code easily. Benefits of InferenceData abstraction would include
 * Simpler testing of inference library independent functionality
 * Elimination of repeated testing on same plotting code
