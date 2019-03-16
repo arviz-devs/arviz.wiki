@@ -28,3 +28,9 @@ https://github.com/arviz-devs/arviz/issues/553
 ArviZ CI rebuilds entire docker container for every test branch. Caching certain portions would reduce CI time, helping increase development speed and reduce infrastructure load.
 
 https://github.com/arviz-devs/arviz/issues/562
+
+## Educational resources
+
+Creation of educational material related to exploratory analysis of Bayesian models with ArviZ. The material will cover topics like data visualization and exploratory analysis of Bayesian models, thus we hope this will help to increase the literacy of the community regarding the theory and good practices related to Bayesian data analysis.
+
+https://github.com/arviz-devs/arviz/wiki/TOC-educational-resources
