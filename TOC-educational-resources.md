@@ -14,12 +14,12 @@
 - Introduction to xarray, InferenceData, and NetCDF for ArviZ
 
 2 Diagnostics
-    * General MCMC diagnostic
-    * Nuts
-    * SMC
-    * VI
+- General MCMC diagnostic
+- Nuts
+- SMC
+- VI
   
-  3 Model criticism
+3 Model criticism
 
 - PPC Plots
 - ?
