@@ -5,8 +5,8 @@
   - colors, shapes, etc
   - continuous vs discrete variables
 -  what is special about Bayesian statistics
-  - uncertainty
-  -
+    - uncertainty
+    - ??
 - Introduction to xarray, InferenceData, and NetCDF for ArviZ
 
 2 Diagnostics
