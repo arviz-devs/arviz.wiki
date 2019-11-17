@@ -8,9 +8,11 @@ The first level functions operates against one axis with one or more variables. 
 
 - `plot_one_kde`
 - `plot_one_hist`
-- `plot_one_trace`
+- `plot_one_sample`
 - `plot_one_box`
 - `plot_one_rug`
+- `plot_one_text`
+- `plot_one_point`
 
 The common input and default values for these functions are
 
@@ -30,4 +32,17 @@ backend: {"matplotlib","bokeh"}
 
 Atomic plot returns the axis.
 
-# Level 2: Combined atomic plots
+# Level 2: Multiple parameters, one atomic plot
+
+# Level 3: Multiple parameters, multiple atomic plots
+
+- `plot_trace <- [plot_dist, plot_sample,plot_ess]`
+- `plot_forest <- [plot_box,plot_kde,plot_violin,plot_point]`
+
+# Level X: Specialized plots
+
+- `plot_posterior <- grid[plot_dist,plot_text]`
+
+# Level Y: Dashboard / PlotGrid
+
+- `plot_dashboard`
