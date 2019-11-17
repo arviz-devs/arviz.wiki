@@ -11,7 +11,7 @@ Function structure:
 
 ArviZ has hierarchical plot-function structure.
 
-# Level 1: Atomic axis (1 axis)
+# Level 1: Atomic plot (1 axis)
 
 The first level functions operates against one axis with one or more variables. Each function then calls backend function to do actual plotting.
 
