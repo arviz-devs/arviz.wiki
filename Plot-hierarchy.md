@@ -38,13 +38,14 @@ Atomic plot returns the axis.
 
 # Level 3: Multiple parameters, multiple atomic plots
 
-- `plot_trace <- [plot_dist, plot_sample,plot_ess]`
-- `plot_forest <- [plot_box,plot_kde,plot_violin,plot_point]`
+- `plot_trace <- plot_grid[plot_dist, {plot_sample,plot_ess}]`
+- `plot_forest <- plot_grid[{plot_box,plot_kde,plot_violin},plot_point,plot_point]`
 
 # Level X: Specialized plots
 
-- `plot_posterior <- grid[plot_dist,plot_text]`
+- `plot_posterior <- plot_grid[plot_dist,plot_text]`
 
 # Level Y: Dashboard / PlotGrid
 
 - `plot_dashboard`
+- `plot_grid`
