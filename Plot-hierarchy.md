@@ -1,5 +1,8 @@
 NOTE: This currently WIP
 
+`function_name <- function_combine[{function_select1,function_select2},function_name1,(function_same_ax1, function_same_axis2)]`
+
+
 ArviZ has hierarchical plot-function structure.
 
 # Level 1: Atomic axis (1 axis)
@@ -38,12 +41,12 @@ Atomic plot returns the axis.
 
 # Level 3: Multiple parameters, multiple atomic plots
 
-- `plot_trace <- plot_grid[plot_dist, {plot_sample,plot_ess}]`
-- `plot_forest <- plot_grid[{plot_box,plot_kde,plot_violin},plot_point,plot_point]`
+- `plot_trace <- plot_grid[plot_grid[plot_dist, {plot_sample,plot_ess}]]`
+- `plot_forest <- plot_grid[plot_grid[{plot_box,plot_kde,plot_violin},plot_point,plot_point]]`
 
 # Level X: Specialized plots
 
-- `plot_posterior <- plot_grid[plot_dist,plot_text]`
+- `plot_posterior <- plot_grid[(plot_dist,plot_text)]`
 
 # Level Y: Dashboard / PlotGrid
 
