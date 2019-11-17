@@ -32,6 +32,8 @@ backend: {"matplotlib","bokeh"}
 
 Atomic plot returns the axis.
 
+# Level 1A: Atomic backend plot
+
 # Level 2: Multiple parameters, one atomic plot
 
 # Level 3: Multiple parameters, multiple atomic plots
