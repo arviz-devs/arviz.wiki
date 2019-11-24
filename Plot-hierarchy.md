@@ -16,15 +16,16 @@ ArviZ has hierarchical plot-function structure.
 The first level functions operates against one axis with one or more variables. Each function then calls backend function to do actual plotting.
 
 These functions include:
-- `plot_one_kde`
-- `plot_one_hist`
-- `plot_one_sample`
-- `plot_one_box`
-- `plot_one_rug`
-- `plot_one_text`
-- `plot_one_point`
-- `plot_one_autocorr`
-- `plot_one_rank`
+- `plot_atomic_kde`
+- `plot_atomic_hist`
+- `plot_atomic_dist <- {plot_atomic_kde, plot_atomic_hist}`
+- `plot_atomic_line`
+- `plot_atomic_box`
+- `plot_atomic_rug`
+- `plot_atomic_text`
+- `plot_atomic_scatter`
+- `plot_atomic_autocorr`
+- `plot_atomic_rank`
 
 The common input and default values for these functions are
 
@@ -51,27 +52,29 @@ Atomic plot returns the axis.
 - `plot_pair`
 - `plot_parallel`
 - `plot_ess`
-- `plot_density <- plot_one_kde`
+- `plot_density <- {plot_atomic_kde, plot_atomic_hist}`
 
 # Level 2B: One or multiple parameters, one or multiple atomic plots
 
 - `plot_rank`
 - `plot_ppc`
 - `plot_joint`
-- `plot_autocorr <- plot_grid[plot_one_autocorr]`
-- `plot_trace <- plot_grid[plot_grid[plot_dist,{plot_one_sample,plot_one_rank}]]`
-- `plot_forest <- plot_grid[plot_grid[{plot_box,plot_kde,plot_violin},plot_one_point,plot_one_point]]`
+- `plot_autocorr <- plot_grid[plot_atomic_autocorr]`
+- `plot_trace <- plot_col[plot_row[plot_atomic_dist,{plot_atomic_line,plot_atomic_rank}]]`
+- `plot_forest <- plot_grid[plot_grid[{plot_atomic_box,plot_atomic_kde,plot_atomic_violin},plot_atomic_box,plot_atomic_box]]`
 
 # Level X: Specialized plots (special parameters)
 
 - `plot_compare`
-- `plot_elpd`
-- `plot_energy <- plot_one_kde`
+- `plot_elpd <- plot_atomic_box`
+- `plot_energy <- plot_atomic_kde`
 - `plot_khat`
 - `plot_loopit`
-- `plot_posterior <- plot_grid[(plot_dist,plot_text)]`
+- `plot_posterior <- plot_grid[(plot_atomic_dist,plotatomic_text)]`
 
 # Level Y: Dashboard / PlotGrid
 
 - `plot_dashboard`
-- `plot_grid`
+- `plot_grid <- plot_row + plot_col`
+- `plot_row`
+- `plot_col`
