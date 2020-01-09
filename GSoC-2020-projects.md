@@ -15,7 +15,7 @@ Before tackling a bigger project it is a good idea to start with some beginner i
 * [Increase support for time-series and regressions](#increase-support-for-time-series-and-regressions)
 * [Extend `InferenceData` capabilities](#extend-InferenceData-capabilities)
 * [Speed-up and parallelize ArviZ](#speed-up-and-parallelize-arviz)
-* [Add refitting algorithms to ArviZ](#Add refitting algorithms to ArviZ)
+* [Add refitting algorithms to ArviZ](#add-refitting-algorithms-to-ArviZ)
 
 ## Expected benefits of working on ArviZ
 Students can who work on ArviZ can expect to their skillset to grow in
