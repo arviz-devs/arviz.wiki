@@ -11,13 +11,21 @@ Before tackling a bigger project it is a good idea to start with some beginner i
 # Projects
 
 * [Increase support for circular and discrete variables](#increase-support-for-circular-and-discrete-variables)
+* [Support multiple observations](#support-multiple-observations)
+* [Increase support for time-series and regressions](#increase-support-for-time-series-and-regressions)
+* [Extend `InferenceData` capabilities](#extend-InferenceData-capabilities)
+* [Speed-up and parallelize ArviZ](#speed-up-and-parallelize-arviz)
+* [Add sampling wrappers to ArviZ](#add-sampling-wrappers-to-arviz)
 
 ## Expected benefits of working on ArviZ
 Students can who work on ArviZ can expect to their skillset to grow in
 * Bayesian Inference libraries
 * Bayesian modeling workflow and model criticism
-* Matplotlib usage
-* Numba optimization (depending on library)
+* Matplotlib and/or bokeh usage
+* xarray usage
+* Numba or Dask optimization (depending on project)
+
+---
 
 ## Increase support for circular and discrete variables
 Currently ArviZ's plots distinguish between discrete and continuous variables. Histograms are used for discrete distributions (variables of integer type) and kernel density estimations (KDE) for continuous distributions (variables of float type). Some functions for circular variables are supported, but this type of variable is not automatically inferred, instead the users must specify they are working with circular variables. Overall the support for continuous variables is very good, not very good for discrete variables and very poor for circular variables. For example there are no proper plots for circular variables like circular KDEs or histograms. Diagnostic and stats are properly computed for circular variables but functions like `az.summary()` does not properly display them. This project aims to make all 3 categories of variables first-class citizens in ArviZ.  
@@ -26,3 +34,38 @@ Currently ArviZ's plots distinguish between discrete and continuous variables. H
 * Osvaldo Martin
 * Ravin Kumar
 * Ari Hartikainen
+
+## Support multiple observations
+ArviZ currently stores the pointwise log likelihood values in a single variable called `log_likelihood` because this quantity is needed for information criteria calculation and for some model checking algorithms. This approach supports multidimensional observations but does not support having multiple observations nor to calculate their LOO/WAIC. There is one ongoing proposal ([#794](https://github.com/arviz-devs/arviz/pull/794)) for the storage issue, however, there is still plenty of work to do. For instance , it is not clear how to handle WAIC/LOO calculation with multiple variables, see [#987](https://github.com/arviz-devs/arviz/issues/987) and references therein. This project aims to gather relevant literature on the subject in order to implement and document the proper algorithm for each case. 
+
+### Possible mentors
+* Osvaldo Martin
+* Ari Hartikainen
+
+## Increase support for time-series and regressions
+Time-series and regressions play a very important role in modelling, and ArviZ currently lacks plots tailored to the typical needs of these models. Some examples of useful plots can be found in [#313](https://github.com/arviz-devs/arviz/issues/313) and [#512](https://github.com/arviz-devs/arviz/issues/512). This project aims to implement several plots to handle time-series and regressions and whenever possible extend them to multidimensional regressions.
+
+### Possible mentors
+* Ari Hartikainen
+* Ravin Kumar
+
+## Extend `InferenceData` capabilities
+Currently, a subset of `InferenceData` object can only be obtained with the `.sel()` method or using the `sel` argument, both of which rely on xarray's `DataSet.sel()`. This provides only limited label based selection capabilities. There are many cases where positional indexing is needed, or where there are repeated labels used as index. It may also be interesting to extend other methods from `xarray.DataSet` to `InferenceData` such as some renaming or reindexing capabilities. The aim of this project is to define a suitable API and implement several helper methods to work with `InferenceData`. 
+
+### Possible mentors
+* Ari Hartikainen
+* Oriol Abril
+
+## Speed-up, parallelize and distribute ArviZ
+ArviZ uses Numba optionally to speed up expensive calculations, achieving noticeable speed ups in some cases. Many ArviZ uses also require an optimization of the memory usage and of the resource handling. Dask combines dynamic task scheduling optimized for computation and “Big Data” collections and it is compatible with both xarray and Numba. The usage of Dask would allow to seamlessly use ArviZ with large databases that do not fit in memory and to optimize the distribution of computational resources. The aim of this project is to make ArviZ compatible with Dask so it may be used as an optional dependency and to build on top of Numba benchmarks to automatically calculate speed ups provided by Dask in some examples. A possible extension would be to work on optimizing `make_ufunc`.
+
+### Possible mentors
+*
+
+## Add refitting algorithms to ArviZ
+Some of the probabilistic programming libraries that integrate with ArviZ allow to easily refit the model on a subset of the data (useful cross validation for example), see [771](https://github.com/arviz-devs/arviz/pull/771) to check the work in progress. The use of sampling wrappers to call the inference libraries from within ArviZ would allow to include algorithms which require refitting to ArviZ. Some interesting examples are the approximate Leave Future Out cross validation or the Simulation Based Calibration. The aim of this project is to extend the sampling wrappers and to implement algorithms requiring refitting of the model.
+
+### Possible mentors
+* Oriol Abril
+
+
