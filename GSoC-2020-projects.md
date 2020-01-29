@@ -14,7 +14,7 @@ Before tackling a bigger project it is a good idea to start with some beginner i
 * [Support multiple observations](#support-multiple-observations)
 * [Increase support for time-series and regressions](#increase-support-for-time-series-and-regressions)
 * [Extend `InferenceData` capabilities](#extend-InferenceData-capabilities)
-* [Speed-up and parallelize ArviZ](#speed-up-and-parallelize-arviz)
+* [Speed-up and parallelize ArviZ](#speed-up,-parallelize-and-distribute-arviz)
 * [Add refitting algorithms to ArviZ](#add-refitting-algorithms-to-ArviZ)
 
 ## Expected benefits of working on ArviZ
