@@ -6,7 +6,7 @@ ArviZ, is a Python package for exploratory analysis of Bayesian models. ArviZ ai
 
 New contributors should first read the [ArviZ documentation](https://arviz-devs.github.io/arviz/), its [contributing guide](https://github.com/arviz-devs/arviz/blob/master/CONTRIBUTING.md) and be familiar with [matplotlib](https://matplotlib.org/) and familiar with the basics of git and [github](https://guides.github.com/activities/hello-world/).
 
-Before tackling a bigger project it is a good idea to start with some beginner issues which can be found [here](https://github.com/arviz-devs/arviz/labels/Beginner) and [here](https://github.com/arviz-devs/arviz/labels/Good%20first%20issue). 
+Before tackling a bigger project it is a good idea to start with some beginner issues which can be found [here](https://github.com/arviz-devs/arviz/contribute). 
 
 # Projects
 
