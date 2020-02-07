@@ -36,18 +36,19 @@ Currently ArviZ's plots distinguish between discrete and continuous variables. H
 * Ari Hartikainen
 
 ## Support multiple observations
-ArviZ currently stores the pointwise log likelihood values in a single variable called `log_likelihood` because this quantity is needed for information criteria calculation and for some model checking algorithms. This approach supports multidimensional observations but does not support having multiple observations nor to calculate their LOO/WAIC. There is one ongoing proposal ([#794](https://github.com/arviz-devs/arviz/pull/794)) for the storage issue, however, there is still plenty of work to do. For instance , it is not clear how to handle WAIC/LOO calculation with multiple variables, see [#987](https://github.com/arviz-devs/arviz/issues/987) and references therein. This project aims to gather relevant literature on the subject in order to implement and document the proper algorithm for each case. 
+ArviZ currently stores the pointwise log likelihood values in a single variable called `log_likelihood` because this quantity is needed for information criteria calculation and for some model checking algorithms. This approach supports multidimensional observations but does not support having multiple observations nor calculating their LOO/WAIC. There is one ongoing proposal ([#794](https://github.com/arviz-devs/arviz/pull/794)) for the storage issue, but there is still plenty of work to do. For instance, it is not clear how to handle WAIC/LOO calculation with multiple variables -- see [#987](https://github.com/arviz-devs/arviz/issues/987) and references therein. This project aims to gather relevant literature on the subject in order to implement and document the proper algorithm for each case. 
 
 ### Possible mentors
 * Osvaldo Martin
 * Ari Hartikainen
 
 ## Increase support for time-series and regressions
-Time-series and regressions play a very important role in modelling, and ArviZ currently lacks plots tailored to the typical needs of these models. Some examples of useful plots can be found in [#313](https://github.com/arviz-devs/arviz/issues/313) and [#512](https://github.com/arviz-devs/arviz/issues/512). This project aims to implement several plots to handle time-series and regressions and whenever possible extend them to multidimensional regressions.
+Time-series and regressions play a very important role in modeling, and ArviZ currently lacks plots tailored to the typical needs of these models. Some examples of useful plots can be found in [#313](https://github.com/arviz-devs/arviz/issues/313) and [#512](https://github.com/arviz-devs/arviz/issues/512). This project aims to implement several plots to handle time-series and regressions, and whenever possible to extend them to multidimensional regressions.
 
 ### Possible mentors
 * Ari Hartikainen
 * Ravin Kumar
+* Alexandre Andorra
 
 ## Extend `InferenceData` capabilities
 Currently, a subset of `InferenceData` object can only be obtained with the `.sel()` method or using the `sel` argument, both of which rely on xarray's `DataSet.sel()`. This provides only limited label based selection capabilities. There are many cases where positional indexing is needed, or where there are repeated labels used as index. It may also be interesting to extend other methods from `xarray.DataSet` to `InferenceData` such as some renaming or reindexing capabilities. The aim of this project is to define a suitable API and implement several helper methods to work with `InferenceData`. 
