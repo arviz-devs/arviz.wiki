@@ -51,7 +51,7 @@ Time-series and regressions play a very important role in modeling, and ArviZ cu
 * Alexandre Andorra
 
 ## Extend `InferenceData` capabilities
-Currently, a subset of `InferenceData` object can only be obtained with the `.sel()` method or using the `sel` argument, both of which rely on xarray's `DataSet.sel()`. This provides only limited label based selection capabilities. There are many cases where positional indexing is needed, or where there are repeated labels used as index. It may also be interesting to extend other methods from `xarray.DataSet` to `InferenceData` such as some renaming or reindexing capabilities. The aim of this project is to define a suitable API and implement several helper methods to work with `InferenceData`. 
+Currently, one can get a subset of `InferenceData` objects only with the `.sel()` method, or by using the `sel` argument, both of which rely on xarray's `DataSet.sel()`. This provides only limited label-based selection capabilities. There are many cases where positional indexing is needed, or where there are repeated labels used as index. It may also be interesting to extend other methods from `xarray.DataSet` to `InferenceData`, such as some renaming or reindexing capabilities. The aim of this project is to define a suitable API and implement several helper methods to work with `InferenceData`. 
 
 ### Possible mentors
 * Ari Hartikainen
