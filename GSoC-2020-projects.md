@@ -58,13 +58,13 @@ Currently, one can get a subset of `InferenceData` objects only with the `.sel()
 * Oriol Abril
 
 ## Speed-up, parallelize and distribute ArviZ
-ArviZ uses Numba optionally to speed up expensive calculations, achieving noticeable speed ups in some cases. Many ArviZ uses also require an optimization of the memory usage and of the resource handling. Dask combines dynamic task scheduling optimized for computation and “Big Data” collections and it is compatible with both xarray and Numba. The usage of Dask would allow to seamlessly use ArviZ with large databases that do not fit in memory and to optimize the distribution of computational resources. The aim of this project is to make ArviZ compatible with Dask so it may be used as an optional dependency and to build on top of Numba benchmarks to automatically calculate speed ups provided by Dask in some examples. A possible extension would be to work on optimizing `make_ufunc`.
+ArviZ uses Numba optionally to speed up expensive calculations, achieving noticeable speed-ups in some cases. Many ArviZ use-cases also require an optimization of the memory usage and of the resource handling. Dask combines dynamic task scheduling optimized for computation and “Big Data” collections and it is compatible with both xarray and Numba. The usage of Dask would allow to seamlessly use ArviZ with large databases that do not fit into memory and to optimize the distribution of computational resources. The aim of this project is to make ArviZ compatible with Dask, so that it may be used as an optional dependency and to build on top of Numba benchmarks to automatically calculate speed-ups provided by Dask in some examples. A possible extension would be to work on optimizing `make_ufunc`.
 
 ### Possible mentors
 * Ravin Kumar
 
 ## Add refitting algorithms to ArviZ
-Some of the probabilistic programming libraries that integrate with ArviZ allow to easily refit the model on a subset of the data (useful cross validation for example), see [771](https://github.com/arviz-devs/arviz/pull/771) to check the work in progress. The use of sampling wrappers to call the inference libraries from within ArviZ would allow to include algorithms which require refitting to ArviZ. Some interesting examples are the approximate Leave Future Out cross validation or the Simulation Based Calibration. The aim of this project is to extend the sampling wrappers and to implement algorithms requiring refitting of the model.
+Some of the probabilistic programming libraries that integrate with ArviZ allow to easily refit the model on a subset of the data (useful cross-validation for example) -- see [771](https://github.com/arviz-devs/arviz/pull/771) to check the work in progress. The use of sampling wrappers to call the inference libraries from within ArviZ would allow to include algorithms which require refitting to ArviZ. Some interesting examples are the approximate Leave Future Out cross-validation or the Simulation Based Calibration. The aim of this project is to extend the sampling wrappers and to implement algorithms requiring refitting of the model.
 
 ### Possible mentors
 * Oriol Abril
