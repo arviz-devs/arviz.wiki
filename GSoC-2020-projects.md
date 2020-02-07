@@ -18,7 +18,7 @@ Before tackling a bigger project it is a good idea to start with some beginner i
 * [Add refitting algorithms to ArviZ](#add-refitting-algorithms-to-ArviZ)
 
 ## Expected benefits of working on ArviZ
-Students can who work on ArviZ can expect to their skillset to grow in
+Students who work on ArviZ can expect their skillset to grow in
 * Bayesian Inference libraries
 * Bayesian modeling workflow and model criticism
 * Matplotlib and/or bokeh usage
