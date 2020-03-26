@@ -18,9 +18,7 @@ Contact us on [Gitter](https://gitter.im/arviz-devs/community)
 ---
 
 ### Documentation refactor
-The user base of ArviZ is continuously growing, and with it, its capabilities and integration with other libraries and even other languages has also grown. The documentation related to ArviZ has also grown to keep up with this growth: some task specific guides like Numba were added when adding new features to ArviZ , the InferenceData schema specification was added to clarify the internal structure of InferenceData objects... 
-
-The idea would be to refactor ArviZ documentation to integrate seamlessly an overview of the libraries, task specific guides (Quickstart, Cookbook, xarray, Numba, refitting...), API reference and educational resources.
+The user base of ArviZ is continuously growing, and with it, its capabilities and integration with other libraries and even other languages has also grown. The documentation related to ArviZ has also grown to keep up with this growth: some task specific guides like Numba were added when adding new features to ArviZ , the InferenceData schema specification was added to clarify the internal structure of InferenceData objects, etc. In summary, the documentation has been growing mostly motivated by necessity with out a clear plan. We want to refactor ArviZ documentation to integrate seamlessly an overview of the library, task specific guides like Quickstart, Cookbook, xarray, Numba and refitting API, and other section like reference and educational resources.
 
 #### References
 * [ArviZ docs](https://arviz-devs.github.io/arviz/)
@@ -36,12 +34,11 @@ As explained in the description above, ArviZ aims to integrate with (m)any proba
 * InferenceData schema specification [examples](https://arviz-devs.github.io/arviz/schema/schema.html#examples)
 * [`from_emcee` docs](https://arviz-devs.github.io/arviz/generated/arviz.from_emcee.html#arviz.from_emcee)
 
-### Modeling workflow guide
-One goal of ArviZ is to ease processing and analyzing Bayesian inference results. These task can sometimes be left out or be partially eclipsed by the inference itself and the inference itself, but they are still of paramount importance to the modeling process. There are several resources and papers on recommended workflows and visualization tools for Bayesian modeling that could be ported to ArviZ as high-profile use cases and examples. That would have the double benefit of informing ArviZ users about tools, diagnostics or plots they do not know about and letting non ArviZ users know about its capabilities.
-
-Another alternative would be to centralize all resources in [Exploratory-Analysis-of-Bayesian-Models](https://github.com/arviz-devs/Exploratory-Analysis-of-Bayesian-Models)
+### Educational Resources
+One goal of ArviZ is to ease processing and analyzing Bayesian inference results. These tasks can sometimes be left out or be partially eclipsed by the inference itself, but they are still of paramount importance to the modeling process. There are several scientific papers providing the theory behind the methods implemented in ArviZ, not all them are written in a very accessible language specially for newcomers. The ArviZ's Educational Resources could help practitioners to better understand these methods and work as an introduction to those people willing to read those scientific papers to gain deeper understanding of susch methods. Additionally, there are several scattered resources and papers on recommended workflows and visualization tools for Bayesian modeling that could be ported to ArviZ as high-profile use cases and examples. All this would have the double benefit of informing ArviZ users about tools, diagnostics or plots they do not know about and letting non ArviZ users know about its capabilities.
 
 #### References
+[Exploratory-Analysis-of-Bayesian-Models](https://github.com/arviz-devs/Exploratory-Analysis-of-Bayesian-Models)
 * Gabry, J., Simpson, D., Vehtari, A., Betancourt, M., & Gelman, A. (2019). Visualization in Bayesian workflow. Journal of the Royal Statistical Society: Series A (Statistics in Society), 182(2), 389-402.
 * https://mc-stan.org/users/documentation/case-studies/pystan_workflow.html
 * [Towards A Principled Bayesian Workflow](https://betanalpha.github.io/assets/case_studies/principled_bayesian_workflow.html) by Michael Betancourt, also has a [Python version](https://github.com/betanalpha/jupyter_case_studies/blob/master/principled_bayesian_workflow/principled_bayesian_workflow.ipynb)
