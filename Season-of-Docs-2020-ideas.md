@@ -12,7 +12,7 @@ Contact us on [Gitter](https://gitter.im/arviz-devs/community)
 
 * [Documentation refactor](#documentation-refactor)
 * [Conversion guides](#conversion-guides)
-* [Modeling workflow guide](#modeling-workflow-guide)
+* [Educational resources](#educational-resources)
 * [Book exercises](#book-exercises)
 
 ---
