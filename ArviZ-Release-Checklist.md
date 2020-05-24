@@ -4,7 +4,7 @@ This documents the recommended procedure for creating a new release of ArviZ. Ea
 
 1. Ensure that the example notebooks in `docs/source/notebooks` run without error. 
 
-1. Increment the version number and update changelog sections. This is currently located in `arviz\__init__.py`.
+1. Increment the version number and update changelog sections. This is currently located in `arviz\__init__.py`. _Optional: increment versions of external dependencies in `.azure-pipelines/azure-pipelines-external.yml`_
 
 1. Install for local development (with new version number), and run tests:
 
