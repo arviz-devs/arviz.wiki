@@ -21,12 +21,11 @@ This documents the recommended procedure for creating a new release of ArviZ. Ea
     * install to virtualenv with `pip arviz/`
     * deactivate and delete virtualenv
 
-1. Push branch to GitHub and confirm TravisCI test pass. 
+1. Push branch to GitHub and confirm Azure tests pass. 
 
 1. Merge into master.
 
 1. Draft a new release using github https://github.com/arviz-devs/arviz/releases
-
 
 1. Release on PyPI using Twine:
 
