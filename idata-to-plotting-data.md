@@ -10,7 +10,7 @@ This can be done by translating idata --> pandas.DataFrame (wide format)
 - On the Bokeh side, dataframe can be inserted into ColumnDataSource (CDS) object.
 - On the matplotlib side, dataframe can be used as a `data` source.
 
-Some plots enable us to update plots with raw data, some need a bit more processing and some need a lot of processing.
+Some plots enable us to update plots with raw data, some need a bit more processing and some need a lot of processing. DataFrame contains GroupBy functionality which can be used for grouped plotting (e.g. by-chain).
 
 # InferenceData to (wide) DataFrame
 
