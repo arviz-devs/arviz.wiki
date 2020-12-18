@@ -45,6 +45,10 @@
 ## Exploratory Analysis Repo
 * Held up on paying people to finish that. Otherwise its a big opportunity cost
 
+## Inference Data to and from R
+* A way to transfer 1 to 1 mapping from ArviZ to posterior and back
+* Need to discuss with posterior devs to see what the best way would be to do this
+
 # Social
 ## Funds
 * NASA Roses Grant
