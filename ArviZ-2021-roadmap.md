@@ -50,6 +50,13 @@
 * Need to discuss with posterior devs to see what the best way would be to do this
 * https://mc-stan.org/posterior/
 
+## Public API Stability
+* Duplicity of plot_dist and plot_kde
+* plot_hdi draws and samples conversion
+* Plotting API is not good, input and output still a mess
+  * Inconsistency in changing things in plots
+  * Are input arguments are all the same
+
 # Social
 ## Funds
 * NASA Roses Grant
