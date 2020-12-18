@@ -16,9 +16,50 @@
   - loo-pit has further issues with ecdf
   - Can be used in convergence diagnostics rater than rank plot
 
+### Proj pred R Package
+   * Determine where this would go in python package world
+
+### Lots of chain plots
+* TFP is creating more chains than samples in some cases
+* Could help with simulation based calibration
+* Rhat computation changes based on short chains versus long chains
+
 ## Refitting
 - reloo + iwmm? (Importance weigted moment matching in R Loo package and supported by BRMS)
   - Can improve results compared to psis loo with less computation time, doesn't always work
   - Can save time for people, but requires that were using the model again
   - https://arxiv.org/abs/1906.08850
 
+## Julia
+* Getting converter for gen.jl
+* Nice to have: Patch in julia's package as a backend
+  * Python needs functionality to patch in backend
+
+## Generic Plotting Backend
+* Let people bring their own backend and let arviz do all the hard math stuff for them
+ 
+## DEI Outreach
+* Make sure we do a couple DEI
+  * Use NumFOCUS money
+
+## Exploratory Analysis Repo
+* Held up on paying people to finish that. Otherwise its a big opportunity cost
+
+# Social
+## Funds
+* NASA Roses Grant
+* Can come up with more precise 
+* Could pay for developers and DEI
+
+## ArviZCon? ArviZ social event?
+* Assume its going to be Finland
+
+## Google Summer of Code
+* Definitely
+
+## Google Summer of Docs
+* Will for this one
+
+## Onboard contributors
+* 2 or 3 new insular
+  * Another jl dev if we do generic plotting backend
