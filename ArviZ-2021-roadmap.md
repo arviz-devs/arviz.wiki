@@ -11,5 +11,5 @@
 - ecdf / ecdf-difference with correct envelopes (more info soon)
   - loo-pit has further issues with ecdf
 
-## refittign
+## refitting
 - reloo + iwmm?
