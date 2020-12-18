@@ -20,4 +20,5 @@
 - reloo + iwmm? (Importance weigted moment matching in R Loo package and supported by BRMS)
   - Can improve results compared to psis loo with less computation time, doesn't always work
   - Can save time for people, but requires that were using the model again
+  - https://arxiv.org/abs/1906.08850
 
