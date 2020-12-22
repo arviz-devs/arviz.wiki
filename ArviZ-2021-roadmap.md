@@ -16,6 +16,12 @@
   - loo-pit has further issues with ecdf
   - Can be used in convergence diagnostics rater than rank plot
 
+5. Switch to `compact=True` by default in our plots. Indeed, plotting more than ~10 parameters separately easily becomes cumbersome. Issue to track this goal [here](https://github.com/arviz-devs/arviz/issues/1468).
+
+6. Add a helper function to easily stack the chain and draws dimensions into a sample dimension, instead of having to do `idata.posterior.stack(sample=("chain", "draw"))`. Often useful when you don't care about which chain a draw is coming from. Issue to track this goal [here](https://github.com/arviz-devs/arviz/issues/1469).
+
+7. Actually deprecate the use of `from_pymc3` without the model. The `FutureWarning` has been there for a while now. Lots of people are still using the old behavior, so it's time to nudge them by doing what we said we'd do. Issue to track this goal [here](https://github.com/arviz-devs/arviz/issues/1470).
+
 ### Proj pred R Package
    * Determine where this would go in python package world
 
