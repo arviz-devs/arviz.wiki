@@ -6,9 +6,10 @@ ArviZ, is a Python package for exploratory analysis of Bayesian models. ArviZ ai
 
 New contributors should first read the [ArviZ documentation](https://arviz-devs.github.io/arviz/), its [contributing guide](https://github.com/arviz-devs/arviz/blob/master/CONTRIBUTING.md) and be familiar with [matplotlib](https://matplotlib.org/) and familiar with the basics of git and [github](https://guides.github.com/activities/hello-world/).
 
-Before tackling a bigger project it is a good idea to start with some beginner issues which can be found [here](https://github.com/arviz-devs/arviz/contribute). 
+Before tackling a bigger project it is a good idea to start with some beginner issues which can be found [here](https://github.com/arviz-devs/arviz/labels/Beginner). 
 
 # Projects
+Below there is a list of possible topics for your GSoC project, we are also open to other topics, contact us on [Gitter](https://gitter.im/arviz-devs/GSoC). Keep in mind that these are only ideas and that probably none of them can be completely solved in a single GSoC project. When writing your proposal, choose some specific tasks and make sure your proposal is adequate for the GSoC time commitment. 
 
 * [Increase support for circular and discrete variables](#increase-support-for-circular-and-discrete-variables)
 * [Support multiple observations](#support-multiple-observations)
