@@ -11,7 +11,7 @@ Before tackling a bigger project it is a good idea to start with some beginner i
 # Projects
 Below there is a list of possible topics for your GSoC project, we are also open to other topics, contact us on [Gitter](https://gitter.im/arviz-devs/GSoC). Keep in mind that these are only ideas and that probably none of them can be completely solved in a single GSoC project. When writing your proposal, choose some specific tasks and make sure your proposal is adequate for the GSoC time commitment. 
 
-* [Increase support for circular and discrete variables](#increase-support-for-circular-and-discrete-variables)
+* [ArviZ Dashboards](#ArviZ-Dashboards)
 * [Support multiple observations](#support-multiple-observations)
 * [Increase support for time-series and regressions](#increase-support-for-time-series-and-regressions)
 * [Extend `InferenceData` capabilities](#extend-InferenceData-capabilities)
@@ -27,14 +27,13 @@ Students who work on ArviZ can expect their skillset to grow in
 * Numba or Dask optimization (depending on project)
 
 ---
+## ArviZ Dashboards
 
-## Increase support for circular and discrete variables
-Currently ArviZ's plots distinguish between discrete and continuous variables. Histograms are used for discrete distributions (variables of integer type) and kernel density estimations (KDE) for continuous distributions (variables of float type). Some functions for circular variables are supported, but this type of variable is not automatically inferred -- instead the users must specify they are working with circular variables. Overall, the support for continuous variables is very good, not very good for discrete variables and very poor for circular variables. For example, there are no proper plots for circular variables, like circular KDEs or histograms. Diagnostics and stats are properly computed for circular variables, but functions like `az.summary()` do not properly display them. This project aims to make all 3 categories of variables first-class citizens in ArviZ.  
+The main proposal is to built dashboard with linked plots, so inspecting multiple dimensions is easier. At first the focus should be the ability  to call templates which only consume data. Some of the possible templates should be prior + prior predictive, sample diagnostics, posterior + posterior predictive, loo, regression. The ability to dynamically add or subtract new plots, change plot types, and manually select and save information should also be considered. This dashboard could be built on top of Panel. Although other alternatives might be explored. 
 
 ### Possible mentors
-* Osvaldo Martin
-* Ravin Kumar
 * Ari Hartikainen
+
 
 ## Support multiple observations
 ArviZ currently stores the pointwise log likelihood values in a single variable called `log_likelihood` because this quantity is needed for information criteria calculation and for some model checking algorithms. This approach supports multidimensional observations but does not support having multiple observations nor calculating their LOO/WAIC. There is one ongoing proposal ([#794](https://github.com/arviz-devs/arviz/pull/794)) for the storage issue, but there is still plenty of work to do. For instance, it is not clear how to handle WAIC/LOO calculation with multiple variables -- see [#987](https://github.com/arviz-devs/arviz/issues/987) and references therein. This project aims to gather relevant literature on the subject in order to implement and document the proper algorithm for each case. 
