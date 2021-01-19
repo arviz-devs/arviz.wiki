@@ -11,7 +11,10 @@ Before tackling a bigger project it is a good idea to start with some beginner i
 # Projects
 Below there is a list of possible topics for your GSoC project, we are also open to other topics, contact us on [Gitter](https://gitter.im/arviz-devs/GSoC). Keep in mind that these are only ideas and that probably none of them can be completely solved in a single GSoC project. When writing your proposal, choose some specific tasks and make sure your proposal is adequate for the GSoC time commitment. 
 
+
 * [ArviZ Dashboards](#ArviZ-Dashboards)
+* [InferenceData R compatibility](#InferenceData-R-compatibility)
+* [New plots](#New-plots)
 * [Support multiple observations](#support-multiple-observations)
 * [Increase support for time-series and regressions](#increase-support-for-time-series-and-regressions)
 * [Extend `InferenceData` capabilities](#extend-InferenceData-capabilities)
@@ -33,6 +36,22 @@ The main proposal is to built dashboard with linked plots, so inspecting multipl
 
 ### Possible mentors
 * Ari Hartikainen
+
+
+## InferenceData R compatibility: 
+
+Work together with [posterior](https://github.com/stan-dev/posterior) developers to enable data sharing between ArviZ and posterior via netCDF.
+
+### Possible mentors
+* 
+
+## New plots: 
+
+New plotting capabilities: add new plots such as dot plots, [half-eye](https://mjskay.github.io/ggdist/) plots, calibration plots for classification (see. e.g. https://avehtari.github.io/modelselection/diabetes.html) (notice that our loo_pit works for binary data). ecdf / ecdf-difference with correct envelopes (Aki will have more info soon)
+
+
+### Possible mentors
+* 
 
 
 ## Support multiple observations
