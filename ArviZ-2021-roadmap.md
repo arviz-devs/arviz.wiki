@@ -8,24 +8,27 @@
 ## Plots
 1. half-eye, dots, see ggdist https://mjskay.github.io/ggdist/
    - Better than violin, smaller, and there are better variations
-2. Dot plots
-  - Useful if people need to infer talk probabilities
-3. Calibration plot for classification, see. e.g. https://avehtari.github.io/modelselection/diabetes.html
+1. Dot plots
+   - Useful if people need to infer talk probabilities
+1. Calibration plot for classification, see. e.g. https://avehtari.github.io/modelselection/diabetes.html
    - Multiclass would be like a pair plots
-4. ecdf / ecdf-difference with correct envelopes (more info soon in hopefully Jan)
-  - loo-pit has further issues with ecdf
-  - Can be used in convergence diagnostics rater than rank plot
-6. Add a helper function to easily stack the chain and draws dimensions into a sample dimension, instead of having to do `idata.posterior.stack(sample=("chain", "draw"))`. Often useful when you don't care about which chain a draw is coming from. Issue to track this goal [here](https://github.com/arviz-devs/arviz/issues/1469).
+1. ecdf / ecdf-difference with correct envelopes (more info soon in hopefully Jan)
+   - loo-pit has further issues with ecdf
+   - Can be used in convergence diagnostics rater than rank plot
+1. Regression plots: hdi, spaghetti plots, multiple outcome plot animations
+   - See examples in [#313](https://github.com/arviz-devs/arviz/issues/313) and [#512](https://github.com/arviz-devs/arviz/issues/512)
+1. Add a helper function to easily stack the chain and draws dimensions into a sample dimension, instead of having to do `idata.posterior.stack(sample=("chain", "draw"))`. Often useful when you don't care about which chain a draw is coming from. Issue to track this goal [here](https://github.com/arviz-devs/arviz/issues/1469).
 
 
 ## Public API Stability
 * Duplicity of plot_dist and plot_kde
 * plot_hdi draws and samples conversion
+* plot_joint deprecation
 * Plotting API is not good, input and output still a mess
   * Inconsistency in changing things in plots
   * Are input arguments are all the same
 
-### Lots of chain plots
+## Lots of chain plots
 * TFP is creating more chains than samples in some cases
 * Could help with simulation based calibration
 * Rhat computation changes based on short chains versus long chains
@@ -35,6 +38,12 @@
   - Can improve results compared to psis loo with less computation time, doesn't always work
   - Can save time for people, but requires that were using the model again
   - https://arxiv.org/abs/1906.08850
+- LFO-CV
+
+## ArviZ dashboard
+Explore interactive and online plots for interactive prior elicitation, diagnose runs on the fly... 
+See also https://github.com/evdoxiataka/ipme
+See proof of concept as a [gist](https://gist.github.com/ahartikainen/0eb924cea21409600ced23881c156dc5).
 
 ## Julia
 * Getting converter for gen.jl
@@ -42,7 +51,7 @@
   * Python needs functionality to patch in backend
 
 
-### Proj pred R Package
+## Proj pred R Package
    * Determine where this would go in python package world (this seems like a work for Bambi)
 
 ## Generic Plotting Backend
