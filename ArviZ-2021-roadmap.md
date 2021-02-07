@@ -47,9 +47,10 @@ See proof of concept as a [gist](https://gist.github.com/ahartikainen/0eb924cea2
 
 ## Julia
 * Getting converter for gen.jl
-* Nice to have: Patch in julia's package as a backend
-  * Python needs functionality to patch in backend
-
+* Experimental Plots.jl and/or Makie.jl recipe implementations for plots (see [ArviZ.jl#108](https://github.com/arviz-devs/ArviZ.jl/issues/108))
+  * Requires reimplementing plot logic in Julia. Including primitives (like rug plot, interval plot, etc), subplots (like KDE plot), and plots (multiple subplots from one or more `Dataset`s) 
+  * Adopt a more Julian syntax for configuration/visualization options
+  * Maintain in parallel with wrappers to call Python ArviZ's plotting functions, so no functionality is lost
 
 ## Proj pred R Package
    * Determine where this would go in python package world (this seems like a work for Bambi)
