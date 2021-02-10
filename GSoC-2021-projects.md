@@ -11,14 +11,22 @@ Before tackling a bigger project it is a good idea to start with some beginner i
 # Projects
 Below there is a list of possible topics for your GSoC project, we are also open to other topics, contact us on [Gitter](https://gitter.im/arviz-devs/GSoC). Keep in mind that these are only ideas and that probably none of them can be completely solved in a single GSoC project. When writing your proposal, choose some specific tasks and make sure your proposal is adequate for the GSoC time commitment. 
 
-
 * [ArviZ Dashboards](#ArviZ-Dashboards)
 * [InferenceData R compatibility](#InferenceData-R-compatibility)
 * [New plots](#New-plots)
 * [Increase support for time-series and regressions](#increase-support-for-time-series-and-regressions)
-* [Extend `InferenceData` capabilities](#extend-InferenceData-capabilities)
 * [Speed-up and parallelize ArviZ](#speed-up-parallelize-and-distribute-arviz)
 * [Add refitting algorithms to ArviZ](#add-refitting-algorithms-to-ArviZ)
+
+Each project also lists some specific requirements needed to be able to successfully complete the project, general requirements are listed below. Note that these requirements can be learnt while writing the proposal and during the community bonding period. You should feel confident to work in any project whose requirements are interesting to you and you would like to learn about them, they are not skills all of which you are expected to know before writing your proposal. We aim for GSoC to provide a win-win scenario where you benefit from an inclusive and thriving environment in which to learn and the library benefits from your contributions.
+
+All projects requires being comfortable using ArviZ and understanding the relations between its 3 main modules: plots, stats and data. However, unless specified otherwise, no specific knowledge of inference libraries of about the internals of `from_xyz` converter functions is needed.
+
+### Python
+Students working on Python projects should be familiar with Python, numpy and scipy and have basic xarray/`InferenceData` knowledge. They should also be able to write unit tests for the added functionality using pytest and be able to enforce development conventions and use black, pylint and pydocstyle for code style and linting.
+
+### Julia
+Students working on Julia projects should be familiar with Julia, PyCall to use Python objects from within Julia, DataFrames and StatsBase. They should also be able to write unit tests for the added functionality using Test.
 
 ## Expected benefits of working on ArviZ
 Students who work on ArviZ can expect their skillset to grow in
@@ -29,30 +37,43 @@ Students who work on ArviZ can expect their skillset to grow in
 * Numba or Dask optimization (depending on project)
 
 ---
-## ArviZ Dashboards
+## ArviZ Dashboards (Python)
 
 The main proposal is to built dashboard with linked plots, so inspecting multiple dimensions is easier. At first the focus should be the ability  to call templates which only consume data. Some of the possible templates should be prior + prior predictive, sample diagnostics, posterior + posterior predictive, loo, regression. The ability to dynamically add or subtract new plots, change plot types, and manually select and save information should also be considered. This dashboard could be built on top of Panel. Although other alternatives might be explored. 
 
 ### Possible mentors
 * Ari Hartikainen
 
+### Required skills
+People working on this project will need to be familiar with Panel (or alternative dashboard framework) and with ArviZ plotting and stats module.
 
-## InferenceData R compatibility: 
+## InferenceData R compatibility (R)
 
-Work together with [posterior](https://github.com/stan-dev/posterior) developers to enable data sharing between ArviZ and posterior via netCDF.
-
-### Possible mentors
-* 
-
-## New plots: 
-
-New plotting capabilities: add new plots such as dot plots, [half-eye](https://mjskay.github.io/ggdist/) plots, calibration plots for classification (see. e.g. https://avehtari.github.io/modelselection/diabetes.html) (notice that our loo_pit works for binary data). ecdf / ecdf-difference with correct envelopes (Aki will have more info soon)
-
+Work together with [posterior](https://github.com/stan-dev/posterior) developers to enable data sharing between ArviZ and posterior via netCDF. 
 
 ### Possible mentors
-* 
+* Oriol Abril
 
-## Increase support for time-series and regressions
+### Required skills
+People working on this project should be familiar with R, the posterior package and one of the netcdf R packages. Basic Python knowledge will also come in handy.
+
+## New plots (Python)
+
+Add new plotting capabilities to ArviZ such as:
+* dot plots
+* [half-eye](https://mjskay.github.io/ggdist/) plots
+* calibration plots for classification (see. e.g. https://avehtari.github.io/modelselection/diabetes.html) (notice that our loo_pit works for binary data)
+* ecdf / ecdf-difference with correct envelopes (see [#1213](https://github.com/arviz-devs/arviz/issues/1213))
+
+
+### Possible mentors
+* Oriol Abril
+* Osvaldo Martin
+
+### Required skills
+People working on this project should be between familiar and proficient in matplotlib and/or bokeh (some plots may be complicated, for example keeping the aspect ratio of the circles in the dot plots independently of the axis ratio). They are also expected to understand the theory and data processing of the chosen plots.
+
+## Increase support for time-series and regressions (Python)
 Time-series and regressions play a very important role in modeling, and ArviZ currently lacks plots tailored to the typical needs of these models. Some examples of useful plots can be found in [#313](https://github.com/arviz-devs/arviz/issues/313) and [#512](https://github.com/arviz-devs/arviz/issues/512). This project aims to implement several plots to handle time-series and regressions, and whenever possible to extend them to multidimensional regressions.
 
 ### Possible mentors
@@ -60,26 +81,44 @@ Time-series and regressions play a very important role in modeling, and ArviZ cu
 * Ravin Kumar
 * Alexandre Andorra
 
-## Extend `InferenceData` capabilities
-Currently, one can get a subset of `InferenceData` objects only with the `.sel()` method, or by using the `sel` argument, both of which rely on xarray's `DataSet.sel()`. This provides only limited label-based selection capabilities. There are many cases where positional indexing is needed, or where there are repeated labels used as index. It may also be interesting to extend other methods from `xarray.DataSet` to `InferenceData`, such as some renaming or reindexing capabilities. The aim of this project is to define a suitable API and implement several helper methods to work with `InferenceData`. 
+### Required skills
+People working on this project should be familiar with matplotlib and/or bokeh and with time-series/regression plots. 
+
+## Native Julia plotting backends (Julia)
+Add native plotting functions in Julia to take advantage of its plotting capabilities and multiple backends when plotting `InferenceData` objects. Check out https://github.com/arviz-devs/ArviZPlots.jl for more details and to see the current experimentation state.
 
 ### Possible mentors
-* Ari Hartikainen
-* Oriol Abril
-* Osvaldo Martin
+* Seth Axen
 
-## Speed-up, parallelize and distribute ArviZ
+### Required skills
+People working on this project should be familiar with Plots.jl, with `InferenceData` and with the targetted plots, it may require implementing a KDE or PSIS in Julia.
+
+## Add Gen converter to ArviZ.jl (Julia)
+Add a converter function to ArviZ.jl to transform inference results obtained with Gen.jl to `InferenceData`.
+
+### Possible mentors
+* Seth Axen
+
+### Required skills
+People working on this project should be familiar with the inference library Gen and with the `InferenceData` schema.
+
+## Speed-up, parallelize and distribute ArviZ (Python)
 ArviZ uses Numba optionally to speed up expensive calculations, achieving noticeable speed-ups in some cases. Many ArviZ use-cases also require an optimization of the memory usage and of the resource handling. Dask combines dynamic task scheduling optimized for computation and “Big Data” collections and it is compatible with both xarray and Numba. The usage of Dask would allow to seamlessly use ArviZ with large databases that do not fit into memory and to optimize the distribution of computational resources. The aim of this project is to make ArviZ compatible with Dask, so that it may be used as an optional dependency and to build on top of Numba benchmarks to automatically calculate speed-ups provided by Dask in some examples. A possible extension would be to work on optimizing `make_ufunc`.
 
 ### Possible mentors
 * Oriol Abril
 * Ravin Kumar
 
+### Required skills
+People working on this project should be familiar with the computational library/ies aimed to use in enhancing ArviZ (i.e. Numba or Dask). Here it may be needed to know about the supported inference libraries and the internals of `from_xyz` converters, for example if using Dask to allow out of memory computation. Some benchmarking knowledge using asv is a plus.
 
-## Add refitting algorithms to ArviZ
-Some of the probabilistic programming libraries that integrate with ArviZ allow to easily refit the model on a subset of the data (useful cross-validation for example) -- see [771](https://github.com/arviz-devs/arviz/pull/771) to check the work in progress. The use of sampling wrappers to call the inference libraries from within ArviZ would allow to include algorithms which require refitting to ArviZ. Some interesting examples are the approximate Leave Future Out cross-validation or the Simulation Based Calibration. The aim of this project is to extend the sampling wrappers and to implement algorithms requiring refitting of the model.
+## Add refitting algorithms to ArviZ (Python)
+Some of the probabilistic programming libraries that integrate with ArviZ allow to easily refit the model on a subset of the data (useful for cross-validation for example). The use of sampling wrappers to call the inference libraries from within ArviZ would allow to include algorithms which require refitting to ArviZ. Some interesting examples are the approximate Leave Future Out cross-validation, Importance Weighted Moment Matching or Simulation Based Calibration. The aim of this project is to extend the sampling wrappers and to implement algorithms requiring refitting of the model. See [example usages of the current wrapper implementation](https://arviz-devs.github.io/arviz/user_guide/sampling_wrappers.html) and the corresponding [api docs](https://arviz-devs.github.io/arviz/api/wrappers.html)
 
 ### Possible mentors
 * Oriol Abril
+
+### Required skills
+People working on this project should be familiar with at least 2 different inference libraries (the more the better though) as well as with the internals of the conversion process. Moreover, they should understand the target algorithms both to design the samplingwrappers api with the final goal in mind and to be able to implement them using said wrappers.
 
 
