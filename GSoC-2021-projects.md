@@ -11,12 +11,14 @@ Before tackling a bigger project it is a good idea to start with some beginner i
 # Projects
 Below there is a list of possible topics for your GSoC project, we are also open to other topics, contact us on [Gitter](https://gitter.im/arviz-devs/GSoC). Keep in mind that these are only ideas and that probably none of them can be completely solved in a single GSoC project. When writing your proposal, choose some specific tasks and make sure your proposal is adequate for the GSoC time commitment. 
 
-* [ArviZ Dashboards](#ArviZ-Dashboards)
-* [InferenceData R compatibility](#InferenceData-R-compatibility)
-* [New plots](#New-plots)
-* [Increase support for time-series and regressions](#increase-support-for-time-series-and-regressions)
-* [Speed-up and parallelize ArviZ](#speed-up-parallelize-and-distribute-arviz)
-* [Add refitting algorithms to ArviZ](#add-refitting-algorithms-to-ArviZ)
+* [ArviZ Dashboards](#arviz-dashboards-python) (Python)
+* [InferenceData R compatibility](#inferencedata-r-compatibility-r) (R)
+* [New plots](#new-plots-python) (Python)
+* [Increase support for time-series and regressions](#increase-support-for-time-series-and-regressions-python) (Python)
+* [Native Julia plotting backends](#native-julia-plotting-backends-julia) (Julia)
+* [Add Gen converter to ArviZ.jl](#add-gen-converter-to-arvizjl-julia) (Julia)
+* [Speed-up and parallelize ArviZ](#speed-up-parallelize-and-distribute-arviz-python) (Python)
+* [Add refitting algorithms to ArviZ](#add-refitting-algorithms-to-arviz-python) (Python)
 
 Each project also lists some specific requirements needed to be able to successfully complete the project, general requirements are listed below. Note that these requirements can be learnt while writing the proposal and during the community bonding period. You should feel confident to work in any project whose requirements are interesting to you and you would like to learn about them, they are not skills all of which you are expected to know before writing your proposal. We aim for GSoC to provide a win-win scenario where you benefit from an inclusive and thriving environment in which to learn and the library benefits from your contributions.
 
