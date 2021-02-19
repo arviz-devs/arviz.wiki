@@ -9,6 +9,21 @@ Where the aim of the probabilistic programming languages is to make it easy to b
 New contributors should first read the [ArviZ documentation](https://arviz-devs.github.io/arviz/), its [contributing guide](https://github.com/arviz-devs/arviz/blob/master/CONTRIBUTING.md) and be familiar with [matplotlib](https://matplotlib.org/) and familiar with the basics of git and [github](https://guides.github.com/activities/hello-world/).
 Before tackling a bigger project it is a good idea to start with some beginner issues which can be found [here](https://github.com/arviz-devs/arviz/labels/Beginner).
 
+## Timeline
+
+- Org Applications Open, 29 January 2021
+- Org Application Deadline, 19 Februrary 2021
+- Orgs Announced, 9 March 2021
+- Student Application Period, 29 March - 13 April 2021
+- Application Review Period, 13 April - 17 May 2021
+- Student Projects Announced, 17 May 2021
+- Community Bonding, 17 May - 7 June 2021
+- Coding, 7 June - 16 August, 2021
+- Evaluations, 12 - 16 July 2021
+- Students Submit Code and Final Evaluations, 16 - 23 August 2021
+- Mentors Submit Final Evaluations, 23 - 30 August 2021
+- Results Announced, 31 August 2021
+
 # Projects
 Below there is a list of possible topics for your GSoC project, we are also open to other topics, contact us on [Gitter](https://gitter.im/arviz-devs/GSoC).
 Keep in mind that these are only ideas and that probably none of them can be completely solved in a single GSoC project.
