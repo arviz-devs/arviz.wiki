@@ -51,6 +51,9 @@ They should also be able to write unit tests for the added functionality using p
 Students working on Julia projects should be familiar with Julia, PyCall to use Python objects from within Julia, DataFrames and StatsBase.
 They should also be able to write unit tests for the added functionality using Test.
 
+### Project priority
+The highest priority projects are (in no particular order): "Add Gen converter to ArviZ.jl", "New plots", "Increase support for time-series and regressions" and "InferenceData R compatibility". What does this mean? Student selection at GSoC has 2 phases. First, Google allocates the slots available based on the initial requests of the participating open source projects. Then, _if necessary_ open source projects choose which subset of the applicants is accepted to comply with the allocated slots. We will send our preferences to Google based on proposal quality _alone_, and only if we receive less slots than requested, would take into account project priority as a tiebreaker between proposals of similar quality.
+
 ## Expected benefits of working on ArviZ
 Students who work on ArviZ can expect their skillset to grow in
 * Bayesian Inference libraries
