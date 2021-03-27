@@ -1,5 +1,7 @@
 # Roadmap topics for 2021
 
+> The development pace of ArviZ is contingent on external funding opportunities, so this roadmap does not mean to imply any specific dates or deadlines. Listed below are the major areas of work the team of core contributors considers important. These are tasks and projects that we would like to do ourselves, when time and resources permit, or that we would be happy to have done by new contributors.
+
 ## TFP
 - Clean up TFP interface for current version and TensorFlow 2
 - Provide a "default trace function" that will extract the metrics arviz expects
