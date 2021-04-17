@@ -20,7 +20,7 @@ The Arviz documentation project will
    * Beginners that are just starting out in statistics and are trying to get oriented
 * Improve documentation readability ensuring the language is accessible by folks from any language background
    * We believe this come in two levels. A guided form that is beginner friendly and reference manual for for advanced users
-      * https://documentation.divio.com/
+      * https://diataxis.fr/
       * https://thegooddocsproject.dev/about/
 * Provide feedback on visual design of graphics
 * Make code changes based on recommendations 
