@@ -14,6 +14,7 @@
    - Useful if people need to infer talk probabilities
 1. Calibration plot for classification, see. e.g. https://avehtari.github.io/modelselection/diabetes.html
    - Multiclass would be like a pair plots
+   - the example mentioned used equispaced bins, but it might be useful option to allow bins that have some minimum number of observations from both classes (I (Aki) did some experiments on this)
 1. ecdf / ecdf-difference with correct envelopes (more info soon in hopefully Jan)
    - loo-pit has further issues with ecdf
    - Can be used in convergence diagnostics rater than rank plot
