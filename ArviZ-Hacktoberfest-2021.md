@@ -10,3 +10,4 @@ Please refer to [ArviZ Contributing Guide](https://arviz-devs.github.io/arviz/co
 
 
 ## Adding "See also" Section
+All the functions in [API Reference](https://arviz-devs.github.io/arviz/api/index.html) guide should be updated to the "See also" section. For each function, this section will consist of the related functions to it. An example of "See also" section can be found on[arviz.compare](https://arviz-devs.github.io/arviz/api/generated/arviz.compare.html) page.
