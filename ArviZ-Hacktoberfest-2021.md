@@ -35,8 +35,4 @@ For checking the preview of changes you have made in docs, take the following st
 **Note:** It will have a warning box that says "This page was created from a pull request (#Your PR number)." It will tell you the PR number whose changes have been implemented. 
    <img width="796" alt="Screenshot 2021-09-29 at 2 12 18 PM" src="https://user-images.githubusercontent.com/47316899/135239435-f991ed85-185c-49f8-a378-ec25936beb36.png">
 
-This way you will be able to check the changes and test the links that you have changed. 
-
-
-
- 
+This way you can test your changes without even building the docs.
