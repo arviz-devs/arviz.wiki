@@ -10,17 +10,25 @@ Please refer to [ArviZ Contributing Guide](https://arviz-devs.github.io/arviz/co
 
 
 ## Adding "See also" Section
-All the functions in [API Reference](https://arviz-devs.github.io/arviz/api/index.html) guide should be updated to the "See also" section. For each function, this section will consist of the related functions to it. An example of "See also" section can be found on[arviz.compare](https://arviz-devs.github.io/arviz/api/generated/arviz.compare.html) page.
+All the functions in [API Reference](https://arviz-devs.github.io/arviz/api/index.html) guide should be updated to the "See also" section. For each function, this section will consist of the related functions to it. An example of "See also" section can be found on [arviz.compare](https://arviz-devs.github.io/arviz/api/generated/arviz.compare.html) page.
 
 ## Adding backend_kwargs
-For adding backend_kwargs in the specific function e.g., `plot_autocorr`, follow the following steps:
-1. Go to [arviz/plots/backend](https://github.com/arviz-devs/arviz/tree/main/arviz/plots/backends) directory.
-2. Go to `matplotlib` and `bokeh` directories one by one. 
-3. Go to the `.py` file of your function, e.g, `autocorrplot.py`.
-4. Search `backend_kwargs`, and check which function it is being passed to. 
-5. Click on the function, it will redirect to function definition files. 
-6. On these pages, check the functions to which `backend_kwargs` are being passed, e.g. in the case of `plot_autocorr`, it is being passed to `figure()` on [line 101](https://github.com/arviz-devs/arviz/blob/a934308e8d8f63b2b6b06b3badf7c93a88112c97/arviz/plots/backends/bokeh/__init__.py#L101).
+Most of the functions contain `backend_kwargs` as an argument. It is required to add the references of functions to which they are passed as arguments. To add the related functions in `backend_kwargs` of a specific function, do the following steps:
 
+1. Go to [arviz/plots/backends](https://github.com/arviz-devs/arviz/tree/main/arviz/plots/backends) directory. It consists of two folders, i.e.,`matplotlib` and `bokeh`.
+2. Both of these directories consist of the `.py` file of your function. For example, if you are updating `plot_autocorr`, both these folders will contain `plot_autocorr.py`. We need to check the `.py` files in both directories. Let's start with `matplotlib`.
+3. Go to your function file in [matplotlib directory](https://github.com/arviz-devs/arviz/tree/main/arviz/plots/backends/matplotlib). 
+4. Search the keyword `backend_kwargs` in the `.py` file and check which functions it is being passed to. If you hover over that function, it will turn yellow. Clicking on the function will show you the function definition points. For example, in the case of `plot_autocorr`, we will search `backend_kwrags` in [matplotlib/autocorrplot.py](https://github.com/arviz-devs/arviz/blob/main/arviz/plots/backends/matplotlib/autocorrplot.py). `backend_kwargs` are being passed to the `create_axis_grid()` function, if we click on it, we can see the two places where it is defined. 
+<img width="700" alt="Screenshot 2021-09-29 at 3 35 00 PM" src="https://user-images.githubusercontent.com/47316899/135252623-c5764308-3c00-4ff4-8e6a-1ccde4d66c0e.png">
+5. Go to the files where the function is defined, and search again `backend_kwargs`. For example, in the case of `plot_autocorr`, we will go to [matplotlib/__init__.py](https://github.com/arviz-devs/arviz/blob/a934308e8d8f63b2b6b06b3badf7c93a88112c97/arviz/plots/backends/matplotlib/__init__.py#L31) and [bokeh/__init__.py](https://github.com/arviz-devs/arviz/blob/a934308e8d8f63b2b6b06b3badf7c93a88112c97/arviz/plots/backends/bokeh/__init__.py#L34). If we search `backend_kwargs` here, we will see that it is being passed to `subplots()` and `figure()` in [matplotlib/__init__.py on line 55](https://github.com/arviz-devs/arviz/blob/a934308e8d8f63b2b6b06b3badf7c93a88112c97/arviz/plots/backends/matplotlib/__init__.py#L55) and [bokeh/__init__.py on line 111](https://github.com/arviz-devs/arviz/blob/a934308e8d8f63b2b6b06b3badf7c93a88112c97/arviz/plots/backends/bokeh/__init__.py#L111), respectively. 
+6. Repeat steps # 4 and 5 for [backends/bokeh](https://github.com/arviz-devs/arviz/tree/a934308e8d8f63b2b6b06b3badf7c93a88112c97/arviz/plots/backends/bokeh).
+7. We need to add references to the functions we got in step # 5. 
+8. You can go to [matplotlib documentation](https://matplotlib.org/stable/contents.html) and [bokeh documentation](https://docs.bokeh.org/en/latest/index.html) to search the functions. 
+9. Use the following syntax to add the function.
+```
+:func:`function_name`
+```
+For example in case of `figure()` we will use `func:`bokeh.plotting.figure``.
 
 ## How to check the preview of docs
 For checking the preview of changes you have made in docs, take the following steps: 
