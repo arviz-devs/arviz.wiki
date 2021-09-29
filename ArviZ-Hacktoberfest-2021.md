@@ -31,7 +31,7 @@ Most of the functions contain `backend_kwargs` as an argument. It is required to
 ```
 For example in case of `figure()` we will use: 
 ```
-func:`bokeh.plotting.figure`
+:func:`bokeh.plotting.figure`
 ```
 
 ## How to check the preview of docs
