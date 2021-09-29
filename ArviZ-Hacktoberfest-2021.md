@@ -7,7 +7,11 @@ ArviZ has opened special issues for beginners and newcomers to encourage them to
 Please refer to [ArviZ Contributing Guide](https://arviz-devs.github.io/arviz/contributing/index.html) for all the guidance on creating issues and opening PRs.
 
 ## Adding docs references 
+Add the links in the docstring of doc using the following guidelines:
 
+* Add links to the ArviZ functions and classes using [Cross-referencing with Sphinx](https://docs.readthedocs.io/en/stable/guides/cross-referencing-with-sphinx.html).
+* Add links to the xarray functions and classes using [Intersphinx](https://docs.readthedocs.io/en/stable/guides/intersphinx.html).
+* Add the rest of the external links using this [syntax](https://sublime-and-sphinx-guide.readthedocs.io/en/latest/references.html#links-to-external-web-pages).
 
 ## Adding "See also" Section
 All the functions in [API Reference](https://arviz-devs.github.io/arviz/api/index.html) guide should be updated to the "See also" section. For each function, this section will consist of the related functions to it. An example of "See also" section can be found on [arviz.compare](https://arviz-devs.github.io/arviz/api/generated/arviz.compare.html) page.
