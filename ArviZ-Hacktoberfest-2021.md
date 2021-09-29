@@ -29,7 +29,10 @@ Most of the functions contain `backend_kwargs` as an argument. It is required to
 ```
 :func:`function_name`
 ```
-For example in case of `figure()` we will use `func:`bokeh.plotting.figure``.
+For example in case of `figure()` we will use: 
+```
+func:`bokeh.plotting.figure`
+```
 
 ## How to check the preview of docs
 For checking the preview of changes you have made in docs, take the following steps: 
