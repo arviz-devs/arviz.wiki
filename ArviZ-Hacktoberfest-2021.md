@@ -6,6 +6,11 @@
 ArviZ has opened special issues for beginners and newcomers to encourage them to participate in open-source. Go to the [ArviZ issue tracker](https://github.com/arviz-devs/arviz/issues) and explore the issues to start working. 
 Please refer to [ArviZ Contributing Guide](https://arviz-devs.github.io/arviz/contributing/index.html) for all the guidance on creating issues and opening PRs.
 
+We also ask you to be patient with reviews. We all want to get the PRs merged as well as making sure that they count for hacktoberfest, 
+however, especially for your first contributions, you should expect to have some review comments requesting further changes or
+tweaks to your PR. Moreover, we are often not able to review due to job time constraints (most of us are volunteers) or personal
+reasons. Even if we try our best, it is not strange that it can take a few days for us to review. 
+
 ## Adding docs references 
 Add the links in the docstring of doc using the following guidelines:
 
