@@ -59,6 +59,6 @@ For checking the preview of changes you have made in docs, take the following st
 This way you can test your changes without even building the docs.
 
 ## Joining the slack channel 
-The ArviZ community has a Slack channel where it welcomes everyone. #documentation channel is for all the queries related to the ArviZ docs. #general is used for general queries, here you can also ask code-related questions.
+The ArviZ community has a Slack channel where it welcomes everyone. `#documentation` channel is for all the queries related to the ArviZ docs. `#general` is used for general queries, here you can also ask code-related questions.
 
 ## Calendar of ArviZ events
