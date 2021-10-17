@@ -57,8 +57,3 @@ For checking the preview of changes you have made in docs, take the following st
    <img width="796" alt="Screenshot 2021-09-29 at 2 12 18 PM" src="https://user-images.githubusercontent.com/47316899/135239435-f991ed85-185c-49f8-a378-ec25936beb36.png">
 
 This way you can test your changes without even building the docs.
-
-## Joining the slack channel 
-The ArviZ community has a Slack channel where it welcomes everyone. `#documentation` channel is for all the queries related to the ArviZ docs. `#general` is used for general queries, here you can also ask code-related questions.
-
-## Calendar of ArviZ events
