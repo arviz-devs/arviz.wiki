@@ -56,16 +56,21 @@ Students who work on ArviZ can expect their skillset to grow in
 ---
 ## ArviZ Dashboards (Python)
 
-The main proposal is to built dashboard with linked plots, so inspecting multiple dimensions is easier.
+The main proposal is to build a dashboard with linked plots, so inspecting multiple dimensions is easier.
 At first the focus should be the ability  to call templates which only consume data.
 Some of the possible templates should be prior + prior predictive, sample diagnostics, posterior + posterior predictive, loo, regression.
 The ability to dynamically add or subtract new plots, change plot types, and manually select and save information should also be considered.
 This dashboard could be built on top of Panel.
 Although other alternatives might be explored.
 
-### Possible mentors
-* Ari Hartikainen
-* Osvaldo Martin
+### Expected outcome
+The expected outcome is a prototype of a new library (or module within the ArviZ library) with building blocks for users to generate 
+dashboards and a couple of working example dashboards built using said prototype. We don't expect the prototype written during GSoC to support including all ArviZ stats and plots as dashboard elements
+
+### Info
+* Expected size: 350h
+* Difficulty rating: medium
+* Potential Mentors: Ari Hartikainen, Osvaldo Martin
 
 ### Required skills
 People working on this project will need to be familiar with Panel (or alternative dashboard framework) and with ArviZ plotting and stats module.
