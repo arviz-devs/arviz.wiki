@@ -41,7 +41,7 @@ Students working on Julia projects should be familiar with Julia, PyCall to use 
 They should also be able to write unit tests for the added functionality using Test.
 
 ### Project priority
-The highest priority projects are (in no particular order): "Add Gen converter to ArviZ.jl", "New plots" and "InferenceData R compatibility". What does this mean? Organizations send a ranked list of their applicants to Google who then selects the x first ranked students. We will
+The highest priority projects are (in no particular order): "Add Gen converter to ArviZ.jl", "Explore design ideas for plotting refactoring" and "InferenceData R compatibility". What does this mean? Organizations send a ranked list of their applicants to Google who then selects the x first ranked students. We will
 use proposal quality as the main evaluation criteria, taking project priority into account only as a tie breaker between proposals of
 similar quality. We recommend you to apply for the projects that interest you as you'll probably write a much better proposal for that and have better chance of being accepted. 
 
