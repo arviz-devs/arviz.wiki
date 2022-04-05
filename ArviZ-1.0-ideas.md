@@ -66,6 +66,9 @@ directly with `xarray.apply_ufunc`) and cleverly loops over the dimensions
 of the input array to call the function on all the relevant subsets. From what I understand,
 this use of loops prevents dask from being able to completely take over.
 
+### Experiments and proposals
+* Proof of concept of using pure xarray and [xarray-einstats](https://xarray-einstats.readthedocs.io/en/latest/) to implement an equivalent to `az.rhat`: https://github.com/OriolAbril/calaix_de_sastre/blob/main/arviz_lab/stats_diagnostics_refactoring.ipynb
+
 ## Dependency handling (significantly less important)
 I think that more and more, inference will be run on clusters, cloud services...
 Having matplotlib as a dependency of ArviZ can make installing it in those minimal
