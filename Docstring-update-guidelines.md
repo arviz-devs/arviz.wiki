@@ -26,4 +26,10 @@ Now on to the highlighted good/bad practices:
   Highlighted aliases:
     - **`InferenceData`**: change things like `az.InferenceData`, `arviz.InferenceData` or `inference data` to this.
     - **`Labeller`**: change `labeller`, `labeller instance` and similars to this
+
+  Built-in types. Links also work automatically with existing types (things like `str`, `int`, `float`...) but for this to work
+  the exact type needs to be used which might not be always clear. Here are some examples to look out for:
+    - **Plurals**: All types in the parameter type description should be in singular. That is, if the type is `dict` or `float`
+      we need to use exactly that, not `dicts` or `float` even if the type is `list of dict` which would be read as _"list of dictionaries"_.
+    - **`object`**: This is the correct type for parameters whose type can be anything. Things like `obj` need to be updated to this.
  
