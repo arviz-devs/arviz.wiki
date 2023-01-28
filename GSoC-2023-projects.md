@@ -1,14 +1,15 @@
 # ArviZ
 
 ArviZ, is a project dedicated to promoting and building tools for exploratory analysis of Bayesian models. It currently has a Python and a Julia interface.
-ArviZ aims to integrate seamlessly with established probabilistic programming languages like PyStan, PyMC (3 and 4), Turing, Soss, emcee, Pyro, and to be easily integrated with novel or bespoke Bayesian analyses.
+
+ArviZ aims to integrate seamlessly with established probabilistic programming languages like PyStan, PyMC, Turing, Soss, emcee, Pyro... and to be easily integrated with novel or bespoke Bayesian analyses.
 Where the aim of the probabilistic programming languages is to make it easy to build and solve Bayesian models, the aim of the ArviZ libraries is to make it easy to process and analyze the results from those Bayesian models.
 
 ## Timeline
 The timeline of the GSoC internships is available at the [GSoC website](https://developers.google.com/open-source/gsoc/timeline)
 
 # Projects
-Below there is a list of possible topics for your GSoC project, we are also open to other topics, contact us on [Gitter](https://gitter.im/arviz-devs/GSoC).
+Below there is a list of possible topics for your GSoC project, we are also open to other topics, contact us on [Gitter](https://gitter.im/arviz-devs/GSoC) (we won't accept proposals on topics outside this idea list from people who hasn't contacted us before).
 Keep in mind that these are only ideas and that some of them can't be solved entirely in a single GSoC project.
 When writing your proposal, choose some specific tasks and make sure your proposal is adequate for the GSoC time commitment. 
 **We expect all projects to be 350h projects**, if you'd like to be considered for a 175h project you _must_ reach out on [Gitter](https://gitter.im/arviz-devs/GSoC). We will not accept 175h applications from people with whom we haven't discussed their time
@@ -34,20 +35,16 @@ They should also be able to write unit tests for the added functionality using p
 Students working on Julia projects should be familiar with Julia, PyCall to use Python objects from within Julia, DataFrames and StatsBase.
 They should also be able to write unit tests for the added functionality using Test.
 
-### Project priority
-The highest priority projects are (in no particular order): "Add Gen converter to ArviZ.jl", "Explore design ideas for plotting refactoring" and "InferenceData R compatibility". What does this mean? Organizations send a ranked list of their applicants to Google who then select the x first ranked students. We will
-use proposal quality as the main evaluation criteria, taking project priority into account only as a tiebreaker between proposals of
-similar quality. We recommend you apply for the projects that interest you as you'll probably write a much better proposal for that and have a better chance of being accepted. 
-
 ## Expected benefits of working on ArviZ
 Students who work on ArviZ can expect their skillset to grow in
 * Bayesian Inference libraries
 * Bayesian modeling workflow and model criticism
 * Matplotlib and/or bokeh usage (depending on project)
-* xarray usage (depending on project)
+* Xarray usage (depending on project)
 * Numba or Dask optimization (depending on project)
 
 ---
+
 ## ArviZ Dashboards (Python)
 
 The main proposal is to build a dashboard with linked plots, so that inspecting multiple dimensions is easier.
@@ -72,18 +69,39 @@ of the prototype to make sure other people can continue the work after GSoC and 
 
 ## Plotting refactoring (Python)
 We are brainstorming ideas to refactor the plotting module that would allow better composability and extensibility of 
-ArviZ plotting. We have some ideas in other wiki pages: 
-* https://github.com/arviz-devs/arviz/wiki/ArviZ-1.0-ideas
-* https://github.com/arviz-devs/arviz/wiki/Plot-hierarchy
+ArviZ plotting. We have some prototypes at https://xrtist.readthedocs.io/en/latest/, and also some older brainstorming docs in
+other wiki pages: [ArviZ 1.0 ideas](https://github.com/arviz-devs/arviz/wiki/ArviZ-1.0-ideas) and [Plot hierarchy](https://github.com/arviz-devs/arviz/wiki/Plot-hierarchy).
 
-### Expected output
-The expected output is a prototype implementation of the ideas in the links above. We don't expect the prototype to replicate all
-ArviZ plots, only a small subset of it to evaluate the implementation and its feasibility as a potential refactor for ArviZ.
+This idea has two possible subprojects: data organization and multiple backend support.
 
-### Required skills
-People working on this project should be familiar with plot facetting and composition with both matplotlib and bokeh. 
+### Data organization
+**Expected output**
+
+The expected output is API improvement suggestions, extensive testing and documentation of `PlotCollection` and `PlotMuseum`
+classes.
+
+**Required skills**
+
+People working on this project should be familiar with plot facetting, grammar of graphics and be comfortable with
+xarray (our plan is to use its latest features). Only basic familiarity with plotting libraries like matplotlib
+and bokeh is needed.
+
+### Multiple backend support
+**Expected output**
+
+Expected output is implementation of several functions into the `xrtist.backend` module, API suggestions
+(particularly on which aesthetics should be part of the common interface layer) and, depending on 
+how advanced the project is by GSoC coding period, contributing to packaging, publishing docs...
+for alpha releases of the library.
+
+**Required skills**
+
+People working on this project should be familiar with visual encoding of data, and be comfortable working with
+both matplotlib and bokeh. Only basic familiarity with xarray and ArviZ itself is needed.
 
 ### Info
 * Expected size: 350h
-* Difficulty rating: hard
-* Potential mentors: Oriol Abril, Ari Hartikainen, Osvaldo Martin
+* Difficulty rating:
+  - Data Organization: hard
+  - Multiple backend support: medium
+* Potential mentors: Oriol Abril, Osvaldo Martin
