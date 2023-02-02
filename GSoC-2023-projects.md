@@ -12,7 +12,7 @@ The timeline of the GSoC internships is available at the [GSoC website](https://
 Below there is a list of possible topics for your GSoC project, we are also open to other topics, contact us on [Gitter](https://gitter.im/arviz-devs/GSoC) (we won't accept proposals on topics outside this idea list from people who hasn't contacted us before).
 Keep in mind that these are only ideas and that some of them can't be solved entirely in a single GSoC project.
 When writing your proposal, choose some specific tasks and make sure your proposal is adequate for the GSoC time commitment. 
-**We expect all projects to be 350h projects**, if you'd like to be considered for a 175h project you _must_ reach out on [Gitter](https://gitter.im/arviz-devs/GSoC). We will not accept 175h applications from people with whom we haven't discussed their time
+**We expect all projects to be 350h projects**, if you'd like to be considered for a 175h project you _must_ reach out to [Gitter](https://gitter.im/arviz-devs/GSoC). We will not accept 175h applications from people with whom we haven't discussed their time
 commitments before submitting the application.
 
 * [ArviZ Dashboards](#arviz-dashboards-python) (Python)
@@ -29,7 +29,7 @@ However, unless specified otherwise, no specific knowledge of inference librarie
 
 ### Python
 Students working on Python projects should be familiar with Python, numpy, and scipy and have basic xarray/`InferenceData` knowledge.
-They should also be able to write unit tests for the added functionality using pytest and be able to enforce development conventions and use black, pylint and pydocstyle for code style and linting.
+They should also be able to write unit tests for the added functionality using pytest and be able to enforce development conventions and use black, pylint, and pydocstyle for code style and linting.
 
 ### Julia
 Students working on Julia projects should be familiar with Julia, PyCall to use Python objects from within Julia, DataFrames and StatsBase.
@@ -39,27 +39,21 @@ They should also be able to write unit tests for the added functionality using T
 Students who work on ArviZ can expect their skillset to grow in
 * Bayesian Inference libraries
 * Bayesian modeling workflow and model criticism
-* Matplotlib and/or bokeh usage (depending on project)
-* Xarray usage (depending on project)
-* Numba or Dask optimization (depending on project)
+* Matplotlib and/or bokeh usage (depending on the project)
+* Xarray usage (depending on the project)
+* Numba or Dask optimization (depending on the project)
 
 ---
 
 ## ArviZ Dashboards (Python)
 
-The main proposal is to build a dashboard with linked plots, so that inspecting multiple dimensions is easier.
-At first, the focus should be the ability to call templates that only consume data.
-Some of the possible templates should be prior + prior predictive, sample diagnostics, posterior + posterior predictive, loo, and regression.
-The ability to dynamically add or subtract new plots, change plot types, and manually select and save information should also be considered.
-This dashboard could be built on top of Panel. Although other alternatives might be explored.
+The objective is to construct dashboards featuring interconnected plots to facilitate the inspection of various dimensions. The dashboards should have the capability to dynamically switch between plot types, and allow manual selection and saving of data. We will use the library Panel. 
 
 ### Required skills
-People working on this project will need to be familiar with Panel (or alternative dashboard framework) and with ArviZ plotting and stats module.
+People working on this project will need to be familiar with Panel and with ArviZ plotting and stats module.
 
 ### Expected outcome
-The expected outcome is a prototype of a new library (or module within the ArviZ library) with building blocks for users to generate 
-dashboards and a couple of working example dashboards built using the said prototype. We don't expect the prototype written during GSoC to support including all ArviZ stats and plots as dashboard elements, but we do expect a writeup/developer guide explaining the design
-of the prototype to make sure other people can continue the work after GSoC and add the rest of ArviZ functions.
+The expected outcome of this project will be the creation of at least one or two dashboards and accompanying documentation that demonstrates how they can be effectively integrated into a Bayesian workflow. 
 
 ### Info
 * Expected size: 350h
@@ -77,19 +71,19 @@ This idea has two possible subprojects: data organization and multiple backend s
 ### Data organization
 **Expected output**
 
-The expected output is API improvement suggestions, extensive testing and documentation of `PlotCollection` and `PlotMuseum`
+The expected output is API improvement suggestions, extensive testing, and documentation of `PlotCollection` and `PlotMuseum`
 classes.
 
 **Required skills**
 
-People working on this project should be familiar with plot facetting, grammar of graphics and be comfortable with
+People working on this project should be familiar with plot facetting, grammar of graphics, and be comfortable with
 xarray (our plan is to use its latest features). Only basic familiarity with plotting libraries like matplotlib
 and bokeh is needed.
 
 ### Multiple backend support
 **Expected output**
 
-Expected output is implementation of several functions into the `xrtist.backend` module, API suggestions
+The expected output is the implementation of several functions into the `xrtist.backend` module, API suggestions
 (particularly on which aesthetics should be part of the common interface layer) and, depending on 
 how advanced the project is by GSoC coding period, contributing to packaging, publishing docs...
 for alpha releases of the library.
