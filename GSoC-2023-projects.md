@@ -125,7 +125,7 @@ Applicants must be familiar with ArviZ.jl and Turing.jl.
 
 ## Model diagnostics plots (Julia)
 
-The objective of this project is to port several diagnostic plots (see [https://python.arviz.org/en/stable/examples/index.html#inference-diagnostics](https://python.arviz.org/en/stable/examples/index.html#inference-diagnostics)) from Python ArviZ to one of the Julia plotting backends: Plots.jl or Makie.jl. This is in fact two subprojects, which are identical except for the backend chosen.
+The objective of this project is to port several [diagnostic plots](https://python.arviz.org/en/stable/examples/index.html#inference-diagnostics)) from Python ArviZ to one of the Julia plotting backends: Plots.jl or Makie.jl. This is in fact two subprojects, which are identical except for the backend chosen.
 
 ### Requirements
 
@@ -143,7 +143,7 @@ Familiarity with ArviZ.jl and well as StatsPlots.jl and RecipesBase.jl for the P
 
 ## Model summary plots (Julia)
 
-The objective of this project is to port several [[summary plots](https://python.arviz.org/en/stable/examples/index.html#example-gallery)](https://python.arviz.org/en/stable/examples/index.html#example-gallery) from Python ArviZ to one of the Julia plotting backends: Plots.jl or Makie.jl. This is in fact two subprojects, which are identical except for the backend chosen.
+The objective of this project is to port several [summary plots](https://python.arviz.org/en/stable/examples/index.html#example-gallery) from Python ArviZ to one of the Julia plotting backends: Plots.jl or Makie.jl. This is in fact two subprojects, which are identical except for the backend chosen.
 
 ### Requirements
 
