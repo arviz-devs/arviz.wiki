@@ -17,6 +17,9 @@ commitments before submitting the application.
 
 * [ArviZ Dashboards](#arviz-dashboards-python) (Python)
 * [Plotting refactoring](#plotting-refactoring-python) (Python)
+* [`reloo` for Turing models](#reloo-for-turing-models-julia) (Julia)
+* [Model diagnostics plots](#model-diagnostics-plots-julia) (Julia)
+* [Model summary plots](#model-summary-plots-julia) (Julia)
 
 Each project also lists some specific requirements needed to be able to successfully complete the project, general requirements are listed below.
 
@@ -32,7 +35,7 @@ Students working on Python projects should be familiar with Python, numpy, and s
 They should also be able to write unit tests for the added functionality using pytest and be able to enforce development conventions and use black, pylint, and pydocstyle for code style and linting.
 
 ### Julia
-Students working on Julia projects should be familiar with Julia, PyCall to use Python objects from within Julia, DataFrames and StatsBase.
+Students working on Julia projects should be familiar with Julia, Statistics/StatsBase, Tables, and the basic of DimensionalData.
 They should also be able to write unit tests for the added functionality using Test.
 
 ## Expected benefits of working on ArviZ
