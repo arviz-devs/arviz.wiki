@@ -1,6 +1,6 @@
 # ArviZ
 
-ArviZ, is a project dedicated to promoting and building tools for exploratory analysis of Bayesian models. It currently has a Python and a Julia interface.
+ArviZ is a project dedicated to promoting and building tools for exploratory analysis of Bayesian models. It currently has a Python and a Julia interface.
 
 ArviZ aims to integrate seamlessly with established probabilistic programming languages like PyStan, PyMC, Turing, Soss, emcee, Pyro... and to be easily integrated with novel or bespoke Bayesian analyses.
 Where the aim of the probabilistic programming languages is to make it easy to build and solve Bayesian models, the aim of the ArviZ libraries is to make it easy to process and analyze the results from those Bayesian models.
@@ -99,3 +99,59 @@ both matplotlib and bokeh. Only basic familiarity with xarray and ArviZ itself i
   - Data Organization: hard
   - Multiple backend support: medium
 * Potential mentors: Oriol Abril, Osvaldo Martin
+
+## `reloo` for Turing models (Julia)
+
+Sometimes approximate LOO-CV gives poor estimates, and explicit cross-validation holding out a few data points is necessary for model comparison. In this project, you would design a PPL-agnostic API for performing cross-validation with resampling, implement the API for Turing models, and use it in a new `reloo` function.
+
+### Required skills
+
+Applicants must be familiar with ArviZ.jl and Turing.jl.
+
+### Expected outcome
+
+- A PPL-agnostic API for model resampling
+- An implementation of the API for Turing models
+- An implementation of `reloo` using this API
+
+### Info
+
+- Expected size: 350h
+- Difficulty rating: hard
+- Potential Mentors: Seth Axen
+
+## Model diagnostics plots (Julia)
+
+The objective of this project is to port several diagnostic plots (see [https://python.arviz.org/en/stable/examples/index.html#inference-diagnostics](https://python.arviz.org/en/stable/examples/index.html#inference-diagnostics)) from Python ArviZ to one of the Julia plotting backends: Plots.jl or Makie.jl. This is in fact two subprojects, which are identical except for the backend chosen.
+
+### Requirements
+
+Familiarity with ArviZ.jl and well as StatsPlots.jl and RecipesBase.jl for the Plots.jl backend or Makie.jl for the Makie.jl backend.
+
+### Expected outcome
+
+- Implementations of several plotting recipes of the applicant’s choice in the chosen backend in a new package (ArviZPlots or ArviZMakie)
+
+### Info
+
+- Expected size: 350h
+- Difficulty rating: medium
+- Potential Mentors: Seth Axen
+
+## Model summary plots (Julia)
+
+The objective of this project is to port several [[summary plots](https://python.arviz.org/en/stable/examples/index.html#example-gallery)](https://python.arviz.org/en/stable/examples/index.html#example-gallery) from Python ArviZ to one of the Julia plotting backends: Plots.jl or Makie.jl. This is in fact two subprojects, which are identical except for the backend chosen.
+
+### Requirements
+
+Familiarity with ArviZ.jl and well as StatsPlots.jl and RecipesBase.jl for the Plots.jl backend or Makie.jl for the Makie.jl backend.
+
+### Expected outcome
+
+- Implementations of several plotting recipes of the applicant’s choice in the chosen backend in a new package (ArviZPlots or ArviZMakie)
+
+### Info
+
+- Expected size: 350h
+- Difficulty rating: medium
+- Potential Mentors: Seth Axen
