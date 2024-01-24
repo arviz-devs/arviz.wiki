@@ -103,6 +103,23 @@ both matplotlib and bokeh. Only basic familiarity with xarray and ArviZ itself i
   - Multiple backend support: medium
 * Potential mentors: Oriol Abril, Osvaldo Martin
 
+
+## Prior elicitation (Python)
+
+PreliZ currently supports eliciation on the observed space (unidimensional) and a few experimental function on the observed space (predictive elicitation). The objective is to expand these features and make them more robust. For instance for predictive elicitation models needs to be defined in PreliZ, with only limited support to models written in other PPLs like Bambi and PyMC. An alternative route for feature expansion is to provide elicitation for multivariate distribution, mainly Dirichlet and MVNormal.
+
+### Required skills
+People working on this project will need to be familiar with PreliZ and possible also ipywidgets.
+
+### Expected outcome
+The expected outcome of this project will be the implementation of new features and accompanying documentation that demonstrates how they can be effectively integrated into a Bayesian workflow. 
+
+### Info
+* Expected size: 350h
+* Difficulty rating: Medium
+* Potential Mentors: Osvaldo Martin
+
+
 ## `reloo` for Turing models (Julia)
 
 Sometimes approximate LOO-CV gives poor estimates, and explicit cross-validation holding out a few data points is necessary for model comparison. In this project, you would design a PPL-agnostic API for performing cross-validation with resampling, implement the API for Turing models, and use it in a new `reloo` function.
