@@ -123,17 +123,17 @@ The expected outcome of this project will be the implementation of new features 
 
 ## `reloo` for Turing models (Julia)
 
-Sometimes approximate LOO-CV gives poor estimates, and explicit cross-validation holding out a few data points is necessary for model comparison. In this project, you would design a PPL-agnostic API for performing cross-validation with resampling, implement the API for Turing models, and use it in a new `reloo` function.
+Sometimes approximate Leave-One-Out cross-validation (LOO-CV) gives poor estimates, and explicit cross-validation holding out a few data points is necessary for model comparison. In this project, you will design a PPL-agnostic API for performing cross-validation with resampling, implement the API for Turing models, and use it in a new `reloo` function.
 
-### Required skills
+### Requirements
 
-Applicants must be familiar with ArviZ.jl and Turing.jl.
+Familiarity with ArviZ.jl and Turing.jl.
 
 ### Expected outcome
 
-- A PPL-agnostic API for model resampling
-- An implementation of the API for Turing models
-- An implementation of `reloo` using this API
+- A PPL-agnostic API for model resampling, added to [PosteriorStats.jl](https://github.com/arviz-devs/PosteriorStats.jl/)
+- An implementation of `reloo` using this API, added to [PosteriorStats.jl](https://github.com/arviz-devs/PosteriorStats.jl/)
+- An implementation of the API for Turing models.
 
 ### Info
 
@@ -143,15 +143,15 @@ Applicants must be familiar with ArviZ.jl and Turing.jl.
 
 ## Model diagnostics plots (Julia)
 
-The objective of this project is to port several [model checking](https://python.arviz.org/en/stable/examples/index.html#model-checking), [model comparison](https://python.arviz.org/en/stable/examples/index.html#model-comparison), or [inference diagnostics](https://python.arviz.org/en/stable/examples/index.html#inference-diagnostics) plots from Python ArviZ to one of the Julia plotting backends: Plots.jl or Makie.jl. This is in fact two subprojects, which are identical except for the backend chosen.
+The objective of this project is to port several [model checking](https://python.arviz.org/en/stable/examples/index.html#model-checking), [model comparison](https://python.arviz.org/en/stable/examples/index.html#model-comparison), or [inference diagnostics](https://python.arviz.org/en/stable/examples/index.html#inference-diagnostics) plots from Python ArviZ to [ArviZ.jl](https://github.com/arviz-devs/ArviZ.jl) using [Makie.jl](https://github.com/JuliaPlots/Makie.jl/).
 
 ### Requirements
 
-Familiarity with ArviZ.jl and well as StatsPlots.jl and RecipesBase.jl for the Plots.jl backend or Makie.jl for the Makie.jl backend.
+Familiarity with ArviZ.jl and Makie.jl.
 
 ### Expected outcome
 
-- Implementations of several plotting recipes of the applicant’s choice in the chosen backend in a new package (ArviZPlots or ArviZMakie)
+- Implementations of several plotting recipes of the applicant’s choice in a new package ArviZMakie.jl.
 
 ### Info
 
@@ -161,15 +161,15 @@ Familiarity with ArviZ.jl and well as StatsPlots.jl and RecipesBase.jl for the P
 
 ## Model summary plots (Julia)
 
-The objective of this project is to port several [distribution plots](https://python.arviz.org/en/stable/examples/index.html#distributions) or [mixed plots](https://python.arviz.org/en/stable/examples/index.html#mixed-plots) from Python ArviZ to one of the Julia plotting backends: Plots.jl or Makie.jl. This is in fact two subprojects, which are identical except for the backend chosen.
+The objective of this project is to port several [distribution plots](https://python.arviz.org/en/stable/examples/index.html#distributions) or [mixed plots](https://python.arviz.org/en/stable/examples/index.html#mixed-plots) from Python ArviZ to [ArviZ.jl](https://github.com/arviz-devs/ArviZ.jl) using [Makie.jl](https://github.com/JuliaPlots/Makie.jl/).
 
 ### Requirements
 
-Familiarity with ArviZ.jl and well as StatsPlots.jl and RecipesBase.jl for the Plots.jl backend or Makie.jl for the Makie.jl backend.
+Familiarity with ArviZ.jl and Makie.jl.
 
 ### Expected outcome
 
-- Implementations of several plotting recipes of the applicant’s choice in the chosen backend in a new package (ArviZPlots or ArviZMakie)
+- Implementations of several plotting recipes of the applicant’s choice in a new package ArviZMakie.jl.
 
 ### Info
 
