@@ -17,7 +17,7 @@ commitments before submitting the application.
 
 * [ArviZ Dashboards](#arviz-dashboards-python) (Python)
 * [Plotting refactoring](#plotting-refactoring-python) (Python)
-* [Prior elicitation](#-Prior-elicitation-python) (Python)
+* [Prior elicitation](#prior-elicitation-python) (Python)
 * [`reloo` for Turing models](#reloo-for-turing-models-julia) (Julia)
 * [Model diagnostics plots](#model-diagnostics-plots-julia) (Julia)
 * [Model summary plots](#model-summary-plots-julia) (Julia)
