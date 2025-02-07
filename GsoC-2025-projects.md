@@ -55,8 +55,7 @@ This idea has two possible subprojects: data organization and multiple backend s
 ### Data organization
 **Expected output**
 
-The expected output is API improvement suggestions, extensive testing, and documentation of `PlotCollection` and `PlotMuseum`
-classes.
+The expected output is API improvement suggestions, extensive testing, and documentation of `PlotCollection` class.
 
 **Required skills**
 
