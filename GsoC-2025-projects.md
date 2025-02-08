@@ -16,8 +16,8 @@ When writing your proposal, choose some specific tasks and make sure your propos
 commitments before applying.
 
 * [Plotting refactoring](#plotting-refactoring-python)
-* [Prior elicitation](#prior-elicitation-python)
 * [Stats and diagnostic refactoring](#Stats-and-diagnostic-refactoring)
+* [Prior elicitation](#prior-elicitation-python)
 
 Each project also lists some specific requirements needed to be able to successfully complete the project, general requirements are listed below.
 
