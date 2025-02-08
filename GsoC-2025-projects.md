@@ -15,8 +15,9 @@ When writing your proposal, choose some specific tasks and make sure your propos
 **We expect all projects to be 350h projects**, if you'd like to be considered for a 175h project you _must_ reach out to [Gitter](https://gitter.im/arviz-devs/GSoC). We will not accept 175h applications from people with whom we haven't discussed their time
 commitments before applying.
 
-* [Plotting refactoring](#plotting-refactoring-python) (Python)
-* [Prior elicitation](#prior-elicitation-python) (Python)
+* [Plotting refactoring](#plotting-refactoring-python)
+* [Prior elicitation](#prior-elicitation-python)
+* [Stats and diagnostic refactoring](#Stats-and-diagnostic-refactoring)
 
 Each project also lists some specific requirements needed to be able to successfully complete the project, general requirements are listed below.
 
@@ -24,11 +25,10 @@ Note that these requirements can be learned while writing the proposal and durin
 You should feel confident to work on any project whose requirements are interesting to you and you would like to learn about them, they are not skills all that you are expected to know before writing your proposal.
 We aim for GSoC to provide a win-win scenario where you benefit from an inclusive and thriving environment in which to learn and the library benefits from your contributions.
 
-All projects require being comfortable using ArviZ and understanding the relations between its 3 main modules: plots, stats, and data.
+The ArviZ-refactoring projects needs an understanding of the relations between its 3 main modules: plots, stats, and base.
 However, unless specified otherwise, no specific knowledge of inference libraries or about the internals of `from_xyz` converter functions is needed.
 
-### Python
-Students working on Python projects should be familiar with Python, numpy, and scipy and have basic xarray/`InferenceData` knowledge.
+Students should be familiar with Python, numpy, and scipy.
 They should also be able to write unit tests for the added functionality using pytest and be able to enforce development conventions and use black, pylint, and pydocstyle for code style and linting.
 
 
@@ -42,7 +42,7 @@ Students who work on ArviZ can expect their skillset to grow in
 
 ---
 
-## Plotting refactoring (Python)
+## Plotting refactoring
 We are refactoring the plotting module for better composability and extensibility, see [arviz-plots](https://arviz-plots.readthedocs.io/en/latest).
 
 **Expected output**
