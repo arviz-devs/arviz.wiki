@@ -45,11 +45,11 @@ Students who work on ArviZ can expect their skillset to grow in
 ## Plotting refactoring
 We are refactoring the plotting module for better composability and extensibility, see [arviz-plots](https://arviz-plots.readthedocs.io/en/latest).
 
-**Expected output**
+### Expected output
 
 The expected output is API improvement, extensive testing, and documentation of `PlotCollection` class and batery-included plots.
 
-**Required skills**
+### Required skills
 
 People working on this project should be familiar with plot facetting, the grammar of graphics, and be comfortable with xarray. Basic familiarity with plotting libraries like matplotlib, bokeh and plotly is needed.
 
@@ -62,11 +62,11 @@ People working on this project should be familiar with plot facetting, the gramm
 
 We are refactoring the stats module, see [arviz-stats](https://arviz-stats.readthedocs.io/en/latest).
 
-**Expected output**
+### Expected output
 
 The expected output is API improvement, extensive testing, and documentation of stats functions.
 
-**Required skills**
+### Required skills
 
 People working on this project should be familiar with bayesian statistics, and the basic of prior/posterior predictive checks, model comparison, sensitivity checks. And willing to learn about new methods for these tasks. They should also be comfortable with xarray.
 
