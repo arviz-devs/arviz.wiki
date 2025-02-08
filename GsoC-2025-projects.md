@@ -31,70 +31,62 @@ However, unless specified otherwise, no specific knowledge of inference librarie
 Students working on Python projects should be familiar with Python, numpy, and scipy and have basic xarray/`InferenceData` knowledge.
 They should also be able to write unit tests for the added functionality using pytest and be able to enforce development conventions and use black, pylint, and pydocstyle for code style and linting.
 
-### Julia
-Students working on Julia projects should be familiar with Julia, Statistics/StatsBase, Tables, and the basic of DimensionalData.
-They should also be able to write unit tests for the added functionality using Test.
 
 ## Expected benefits of working on ArviZ
 Students who work on ArviZ can expect their skillset to grow in
 * Bayesian Inference libraries
 * Bayesian modeling workflow and model criticism
-* Matplotlib and/or bokeh usage (depending on the project)
+* Matplotlib, bokeh, plotly usage (depending on the project)
 * Xarray usage (depending on the project)
 * Numba or Dask optimization (depending on the project)
 
 ---
 
 ## Plotting refactoring (Python)
-We are brainstorming ideas to refactor the plotting module that would allow better composability and extensibility of 
-ArviZ plotting. We have some prototypes at https://xrtist.readthedocs.io/en/latest/, and also some older brainstorming docs in
-other wiki pages: [ArviZ 1.0 ideas](https://github.com/arviz-devs/arviz/wiki/ArviZ-1.0-ideas) and [Plot hierarchy](https://github.com/arviz-devs/arviz/wiki/Plot-hierarchy).
+We are refactoring the plotting module for better composability and extensibility, see [arviz-plots](https://arviz-plots.readthedocs.io/en/latest).
 
-This idea has two possible subprojects: data organization and multiple backend support.
-
-### Data organization
 **Expected output**
 
-The expected output is API improvement suggestions, extensive testing, and documentation of `PlotCollection` class.
+The expected output is API improvement, extensive testing, and documentation of `PlotCollection` class and batery-included plots.
 
 **Required skills**
 
-People working on this project should be familiar with plot facetting, the grammar of graphics, and be comfortable with
-xarray (our plan is to use its latest features). Only basic familiarity with plotting libraries like matplotlib
-and bokeh is needed.
-
-### Multiple backend support
-**Expected output**
-
-The expected output is the implementation of several functions into the `xrtist.backend` module, API suggestions
-(particularly on which aesthetics should be part of the common interface layer) and, depending on 
-how advanced the project is by GSoC coding period, contributing to packaging, publishing docs...
-for alpha releases of the library.
-
-**Required skills**
-
-People working on this project should be familiar with the visual encoding of data, and be comfortable working with
-both matplotlib and Bokeh. Only basic familiarity with xarray and ArviZ itself is needed.
+People working on this project should be familiar with plot facetting, the grammar of graphics, and be comfortable with xarray. Basic familiarity with plotting libraries like matplotlib, bokeh and plotly is needed.
 
 ### Info
 * Expected size: 350h
-* Difficulty rating:
-  - Data Organization: hard
-  - Multiple backend support: medium
+* Difficulty rating: hard
+* Potential mentors: Osvaldo Martin
+
+## Stats and diagnostic refactoring
+
+We are refactoring the stats module, see [arviz-stats](https://arviz-stats.readthedocs.io/en/latest).
+
+**Expected output**
+
+The expected output is API improvement, extensive testing, and documentation of stats functions.
+
+**Required skills**
+
+People working on this project should be familiar with bayesian statistics, and the basic of prior/posterior predictive checks, model comparison, sensitivity checks. And willing to learn about new methods for these tasks. They should also be comfortable with xarray.
+
+### Info
+* Expected size: 350h
+* Difficulty rating: hard
 * Potential mentors: Osvaldo Martin
 
 
-## Prior elicitation (Python)
+## Prior elicitation
 
-PreliZ currently supports elicitation on the observed space (unidimensional) and a few experimental functions on the observed space (predictive elicitation). The objective is to expand these features and make them more robust. For instance, predictive elicitation models need to be defined in PreliZ, with only limited support for models written in other PPLs like Bambi and PyMC. An alternative route for feature expansion is to provide elicitation for multivariate distribution, mainly Dirichlet and MVNormal.
+PreliZ currently supports elicitation on the observed space (unidimensional) and a few experimental functions on the observed space (predictive elicitation). The objective is to expand these features and make them more robust. 
 
 ### Required skills
-People working on this project will need to be familiar with PreliZ and possibly also ipywidgets.
+People working on this project will need to be familiar with Bayesian statistics, PreliZ and possibly also ipywidgets.
 
 ### Expected outcome
 The expected outcome of this project will be the implementation of new features and accompanying documentation that demonstrates how they can be effectively integrated into a Bayesian workflow. 
 
 ### Info
 * Expected size: 350h
-* Difficulty rating: Medium
+* Difficulty rating: hard
 * Potential Mentors: Osvaldo Martin
