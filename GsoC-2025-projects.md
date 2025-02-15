@@ -18,21 +18,16 @@ commitments before applying.
 * [Feature parity](#Feature-Parity)
 * [Prior elicitation](#prior-elicitation)
 
-Each project also lists some specific requirements needed to be able to successfully complete the project, general requirements are listed below.
-
-Note that these requirements can be learned while writing the proposal and during the community bonding period.
-You should feel confident to work on any project whose requirements are interesting to you and you would like to learn about them, they are not skills all that you are expected to know before writing your proposal.
-We aim for GSoC to provide a win-win scenario where you benefit from an inclusive and thriving environment in which to learn and the library benefits from your contributions.
-
-
 Students should be familiar with Python, numpy, and scipy.
 They should also be able to write unit tests for the added functionality using pytest and be able to enforce development conventions and use black, pylint, and pydocstyle for code style and linting.
 
+Each project also lists some specific requirements needed to be able to complete the project. Note that some of these requirements can be learned while writing the proposal and during the community bonding period. You should feel confident to work on any project whose requirements are interesting to you and you would like to learn about them, they are not skills all that you are expected to know before writing your proposal. We aim for GSoC to provide a win-win scenario where you benefit from an inclusive and thriving environment in which to learn and the library benefits from your contributions.
+
 
 ## Expected benefits of working on ArviZ
-Students who work on ArviZ can expect their skillset to grow in
+Students who work on ArviZ can expect their skills to grow in
 * Bayesian Inference libraries
-* Bayesian modeling workflow and model criticism
+* Bayesian modelling workflow and model criticism
 * Matplotlib, bokeh, plotly usage (depending on the project)
 * Xarray usage (depending on the project)
 * Numba or Dask optimization (depending on the project)
