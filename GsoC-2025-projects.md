@@ -79,4 +79,4 @@ The expected outcome of this project will be features and accompanying documenta
 ### Info
 * Expected size: 350h
 * Difficulty rating: hard
-* Potential Mentors: Osvaldo Martin
+* Potential Mentors: Osvaldo Martin, Rohan Babbar
