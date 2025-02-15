@@ -61,7 +61,7 @@ Those primarily interested in adding statistical or diagnostic features should h
 ### Info
 * Expected size: 350h
 * Difficulty rating: hard
-* Potential mentors: Osvaldo Martin
+* Potential mentors: Osvaldo Martin, Andy Maloney
 
 ## Prior elicitation
 
