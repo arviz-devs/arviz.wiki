@@ -61,4 +61,4 @@ The minimum expected output is all projects having:
 ### Info
 * Expected size: 350h
 * Difficulty rating: medium
-* Potential mentors: Oriol Abril
+* Potential mentors: Oriol Abril and Osvaldo Martin
