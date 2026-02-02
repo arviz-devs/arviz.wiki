@@ -21,7 +21,6 @@ When writing your proposal, choose some specific tasks and make sure your propos
 **We expect all projects to be 350h projects**, if you'd like to be considered for a 175h project, you _must_ reach out to [Gitter](https://gitter.im/arviz-devs/GSoC). We will not accept 175h applications from people with whom we haven't discussed their time
 commitments before applying.
 
-* [Feature parity](#Feature-Parity)
 * [DevOps improvement and standardization](#DevOps-improvement-and-standardization)
 
 
@@ -40,34 +39,6 @@ Students who work on ArviZ can expect their skills to grow in
 * Modern DevOps tooling (depending on the project)
 
 ---
-
-## Feature Parity
-
-We have recently refactored ArviZ into three sub-packages: ArviZ-base, ArviZ-stats, and ArviZ-plots. You can see an example of this new structure in [arviz-plots](https://arviz-plots.readthedocs.io/en/latest). This refactor introduces changes to both the API and the internal implementation, with most design decisions already established. However, the main task remaining is bringing existing features from legacy ArviZ into the new structure.
-
-Some key features still missing include:
-
-* 2D KDE plots
-* Support for circular variables (we have in arviz-stats, but missing features in arviz-plots) 
-* Better support for discrete variables, like automatically switching to ecdf or histograms in `plot_dist`.
-
-
-Some other features could be missing and should be identified as part of the project.
- 
-### Expected output
-
-The expected output is a collection of implemented and tested features that enhance feature parity with the legacy version, accompanied by relevant documentation.
-
-### Required skills
-
-Participants focusing on plotting features should be familiar with plot faceting, the grammar of graphics, and comfortable working with xarray. Basic knowledge of plotting libraries such as Matplotlib, Bokeh, and Plotly is also required.  
-
-Those primarily interested in adding statistical or diagnostic features should have a good understanding of Bayesian statistics and be comfortable with xarray. Depending on the specific features they plan to implement, they should also be familiar with at least one of the following topics: prior/posterior predictive checks, model comparison, or sampling diagnostics.
-
-### Info
-* Expected size: 350h
-* Difficulty rating: hard
-* Potential mentors: Osvaldo Martin, Oriol Abril
 
 ## DevOps improvement and standardization
 With the recent refactor, we have started standardizing common development tasks using [tox](https://tox.wiki/en/stable/). We think this helps switch between the different ArviZverse repositories with minimal overhead, but the tasks in each repository have started to diverge. The packages are independent and have different needs, but we should also strive for a common baseline regarding docs, type hints, testing with stable versions, and nightlies...
