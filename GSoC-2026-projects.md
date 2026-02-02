@@ -20,11 +20,10 @@ Don't use them to generate what you want to pass as "your ideas", use them to cr
 Moreover, the context of the program is open source, where communication and trust are key. Asking your mentors and other maintainers to read an "LLM polished" PR description spanning 4 paragraphs instead of your initial 3 bullet points which contain the same information will only slow down the reviews you'll get. Don't do that, write your own PR messages. The results are likely going to be shorter, easier to follow, less unnecessary verbose and more useful information, so we will have an easier time reviewing it. Don't treat communication as a burden, respect other people. Last but not least, we have also seen many cases where the PR description does not match the actual changes which pulverizes any trust you might have already gained.
 
 # Projects
-Below is a list of possible topics for your GSoC project. We are also open to other topics. Contact us on [Gitter](https://gitter.im/arviz-devs/GSoC) (we won't accept proposals on topics outside this idea list from people who haven't contacted us before).
-Keep in mind that these are only ideas and that some of them can't be solved entirely in a single GSoC project.
+Below is a list of possible topics for your GSoC project. We are also open to other topics. Contact us on [GitHub discussions](https://github.com/arviz-devs/arviz/discussions/categories/general) (we won't accept proposals on topics outside this idea list from people who haven't contacted us before).
+
 When writing your proposal, choose some specific tasks and make sure your proposal is adequate for the GSoC time commitment. 
-**We expect all projects to be 350h projects**, if you'd like to be considered for a 175h project, you _must_ reach out to [Gitter](https://gitter.im/arviz-devs/GSoC). We will not accept 175h applications from people with whom we haven't discussed their time
-commitments before applying.
+**We expect all projects to be 350h projects**, if you'd like to be considered for a 175h project, you _must_ reach out on [GitHub discussions](https://github.com/arviz-devs/arviz/discussions/categories/general). We will not accept 175h applications from people with whom we haven't discussed their time commitments before applying.
 
 * [DevOps improvement and standardization](#DevOps-improvement-and-standardization)
 
