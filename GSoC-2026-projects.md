@@ -12,7 +12,12 @@ The timeline of the GSoC internships is available at the [GSoC website](https://
 
 First and foremost, GSoC is NOT a code-for-hire program. Your results will matter, but they don't matter as much as your journey and learnings. You will be working on a completely new to you and complex codebase, which means you will make mistakes. The mistakes themselves will never be an issue; what is a grave issue is repeating the same mistakes over and over because it shows you are not learning.
 
-You can use LLMs if you so choose, but we strongly discourage it. Again, the main goal of the program is learning,g which can be slowed or even completely hindered if relying on LLMs. Moreover, the context of the program is open source, where communication and trust are key. Asking your mentors and other maintainers to read an "LLM polished" PR description spanning 4 paragraphs instead of your initial 5 bullet points, which contain the same information,n will only slow down the reviews you'll get. Moreover, we have seen it isn't strange in such cases for the PR description not match the actual changes, which pulverizes any trust you might have already gained.
+### Usage of LLM based tools
+You can use LLMs if you so choose but we strongly discourage relying on them. Again, the main goal of the program is learning which can be slowed or even completely hindered when uncritically relying on LLMs. LLMs tend to hinder learning when they replace your own reasoning instead of supporting it, you are the one responsible for any code you write/generate, so you should be able to fully understand your code. If you can not explain, debug, or modify it, then you are not fully understanding it. LLMs can be helpful when used in a more reflective way.
+
+Don't use them to generate what you want to pass as "your ideas", use them to critique your own ideas, ask help when you need to clarify or polish docstrings, or help identify missing tests and edge cases. Do not trust their output without careful and extensive review; use LLMs output as suggestions, iterate and reflect over them to identify better choices. LLMs often make mistakes, hallucinate, and suggest suboptimal or incorrect solutions, they have a tendency to be too verbose, more text than needed, more code than needed, more tests than needed, etc. They also have a tendency to reaffirm whatever you tell them, even if completely wrong.
+
+Moreover, the context of the program is open source, where communication and trust are key. Asking your mentors and other maintainers to read an "LLM polished" PR description spanning 4 paragraphs instead of your initial 3 bullet points which contain the same information will only slow down the reviews you'll get. Don't do that, write your own PR messages. The results are likely going to be shorter, easier to follow, less unnecessary verbose and more useful information, so we will have an easier time reviewing it. Don't treat communication as a burden, respect other people. Last but not least, we have also seen many cases where the PR description does not match the actual changes which pulverizes any trust you might have already gained.
 
 # Projects
 Below is a list of possible topics for your GSoC project. We are also open to other topics. Contact us on [Gitter](https://gitter.im/arviz-devs/GSoC) (we won't accept proposals on topics outside this idea list from people who haven't contacted us before).
@@ -32,11 +37,10 @@ Each project also lists some specific requirements needed to be able to complete
 
 ## Expected benefits of working on ArviZ
 Students who work on ArviZ can expect their skills to grow in
-* Bayesian Inference libraries
-* Bayesian modelling workflow and model criticism
-* Matplotlib, bokeh, plotly usage (depending on the project)
-* Xarray usage (depending on the project)
-* Modern DevOps tooling (depending on the project)
+
+* Matplotlib, bokeh, plotly usage
+* Xarray usage
+* Modern DevOps tooling
 
 ---
 
@@ -50,13 +54,18 @@ The main peculiarity of this project is that it will have minimal Bayesian model
 ### Expected output
 The minimum expected output is all projects having:
 
-* type hints through docstub
+* type hints through [docstub](https://docstub.readthedocs.io/stable/)
+* extended tests for known issues and areas lacking coverage
 * tests treat warnings as errors
 * tests with scientific Python nightlies
 * mypy (and/or similar) static typing checks
 
-### Required skills
+Note this in principle is not a rewrite/overhaul of the infrastructure. Tools being used in one of the repositories but not the others will be prioritized over changing the existing workflow for the repos where there is something already and adding the new tool to the rest too.
 
+### Required skills
+The main required skills for this project will be knowledge of DevOps tools like tox, pytest, pre-commit, ruff, docstub, mypy and others depending on the specific proposal and focus areas.
+
+We have mentioned that unlike past ArviZ projects this requires minimal Bayesian modeling knowledge. On the other hand, it will also require a deeper understanding of the whole library and the interactions between the different modules and submodules. You can't restrict yourself to understanding the `arviz_plots.plots` and `arviz_plots.visuals` submodules which was the norm in past projects (and in many GSoC projects in general).
 
 ### Info
 * Expected size: 350h
