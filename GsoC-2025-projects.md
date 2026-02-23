@@ -1,5 +1,8 @@
 # ArviZ
 
+> [!IMPORTANT]
+> This page is no longer relevant, read the page for the current year instead.
+
 ArviZ is a project dedicated to promoting and building tools for exploratory analysis of Bayesian models. It currently has a Python and a Julia interface. All projects listed below are for the Python interface.
 
 ArviZ aims to seamlessly integrate with established probabilistic programming languages like PyStan, PyMC, Turing, Soss, emcee, and Pyro and to be easily integrated with novel or bespoke Bayesian analyses.
