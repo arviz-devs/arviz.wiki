@@ -19,6 +19,14 @@ Don't use them to generate what you want to pass as "your ideas"; use them to cr
 
 Moreover, the context of the program is open source, where communication and trust are key. Asking your mentors and other maintainers to read an "LLM polished" PR description spanning 4 paragraphs instead of your initial 3 bullet points, which contain the same information, will only slow down the reviews you'll get. Don't do that, write your own PR messages. The results are likely going to be shorter, easier to follow, less unnecessarily verbose, and more useful, so we will have an easier time reviewing them. Don't treat communication as a burden; respect other people. Last but not least, we have also seen many cases where the PR description does not match the actual changes, which pulverizes any trust you might have already gained.
 
+### Useful references
+* [ArviZ code of conduct](https://www.arviz.org/en/latest/CODE_OF_CONDUCT.html)
+* [ArviZ contributing guide](https://python.arviz.org/en/latest/contributing/index.html), and some highlighted pages within it:
+  - [Contributing code via PRs](https://python.arviz.org/en/latest/contributing/contributing_prs.html)
+  - [PR step by step tutorial](https://python.arviz.org/en/stable/contributing/pr_tutorial.html)
+  - [PR checklist](https://python.arviz.org/en/stable/contributing/pr_checklist.html)
+  - [Issue triaging](https://python.arviz.org/en/stable/contributing/issue_triaging.html) (due to the recent refactor a large number of issues are outdated, this page can help check if an issue is still relevant)
+
 # Projects
 Below is a list of possible topics for your GSoC project. We are also open to other topics. Contact us on [GitHub discussions](https://github.com/arviz-devs/arviz/discussions/categories/general) (we won't accept proposals on topics outside this idea list from people who haven't contacted us before).
 
