@@ -19,6 +19,13 @@ Don't use them to generate what you want to pass as "your ideas"; use them to cr
 
 Moreover, the context of the program is open source, where communication and trust are key. Asking your mentors and other maintainers to read an "LLM polished" PR description spanning 4 paragraphs instead of your initial 3 bullet points, which contain the same information, will only slow down the reviews you'll get. Don't do that, write your own PR messages. The results are likely going to be shorter, easier to follow, less unnecessarily verbose, and more useful, so we will have an easier time reviewing them. Don't treat communication as a burden; respect other people. Last but not least, we have also seen many cases where the PR description does not match the actual changes, which pulverizes any trust you might have already gained.
 
+### Evaluation overview
+The evaluation of applicants generally depends on two things: 1) the interaction with the team and the community in issues and PRs, and 2) the proposal itself. In later stages, and depending on the circumstances, we might also ask for a short interview.
+
+When looking at participation in issues and PRs the main things we care about are: you have gone through the contributing guide and made an effort to follow it; you are receptive to review comments and address them; you progressively learn about the libraries, their state, structure and conventions; you are aware about your own knowledge and limitations and ask questions when necessary. On the other hand, if the PR is directly related to the project plays no role whatsoever.
+
+When looking at the proposals, the main things we look at are: the coherence of the plan and its fit with the current state of the library; the timeline structure and organization. We know that estimating how long something will take is extremely hard. However, even if the timings are not absolutely accurate the timeline still provides very useful information such as dependencies between different tasks or a complexity grading of the proposed tasks.
+
 ### Useful references
 * [ArviZ code of conduct](https://www.arviz.org/en/latest/CODE_OF_CONDUCT.html)
 * [ArviZ contributing guide](https://python.arviz.org/en/latest/contributing/index.html), and some highlighted pages within it:
